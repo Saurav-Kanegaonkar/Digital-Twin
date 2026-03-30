@@ -1,0 +1,20 @@
+# Data (too large for git, downloaded by setup.sh)
+data/
+
+# Fine-tuned adapters
+*-adapter*/
+*-adapter-*/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

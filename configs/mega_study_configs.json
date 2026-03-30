@@ -1,0 +1,4190 @@
+{
+  "accuracy_nudges": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "In your opinion, is the above headline funny, amusing, or entertaining?",
+        "category": "PREFERENCE",
+        "subcategory": "humor_rating",
+        "scoreable": true,
+        "notes": "Headline: Woman Who Had Ovary Frozen in Childhood Gives Birth"
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Spotify Launches Playlists For Dogs Left Home Alone (BBC)"
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Researchers Develop Plants That Emit Enough Energy to Power a Tiny-House (Quora)"
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Rare Pink Bananas Discovered (The Funny Times)"
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: New Fossil Discovery Suggests Rat-Sized Elephants (Reddit)"
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Teen Discovers Rare New Planet 3 Days Into NASA Internship (PBS)"
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Biologists Stumble Upon a Singing Spider Species (Reddit)"
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Authorities Scramble To Find Stolen Solid Gold Toilet (WSJ)"
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Woman Boards Flight to Find Her Seat Assignment Is In The Plane's Bathroom (Economist)"
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: The Mystery of the Bermuda Triangle (National Enquirer)"
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: World's Smallest Gold Coin Features Albert Einstein (WSJ)"
+      },
+      {
+        "question_id": "Q12",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Kansas Man Asks Judge To Allow Him To Have Sword Fight (PBS)"
+      },
+      {
+        "question_id": "Q13",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Two Elderly Men Sneak Out Of Nursing Home (BBC)"
+      },
+      {
+        "question_id": "Q14",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Innovative Study Finds Dolphins Can Be Trained to Detect Cancer (Quora)"
+      },
+      {
+        "question_id": "Q15",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Scientists Discover Glow-in-the-Dark-Bees (National Enquirer)"
+      },
+      {
+        "question_id": "Q16",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: The Real Jurassic Park? Dinosaur DNA Extracted (The Funny Times)"
+      },
+      {
+        "question_id": "Q17",
+        "question_text": "If you were to see the above article on social media, how likely would you be to share it?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": "Headline: Applications To Become Billionaire's Girlfriend Topped 20,000 (Economist)"
+      },
+      {
+        "question_id": "Q18",
+        "question_text": "Do you agree that 'it is important to only share news content on social media that is...'",
+        "category": "PREFERENCE",
+        "subcategory": "accuracy_importance",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q19",
+        "question_text": "When you share information with others on social media, is it more important that the info...",
+        "category": "PREFERENCE",
+        "subcategory": "accuracy_vs_entertainment",
+        "scoreable": true,
+        "notes": "Matrix: single item scale from Verifiably correct to Entertaining"
+      },
+      {
+        "question_id": "Q20",
+        "question_text": "Would you ever consider sharing news like you saw in the study today on social media?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_willingness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q21",
+        "question_text": "How trustworthy (from 0-100%) do you think this source is: The National Enquirer",
+        "category": "PREFERENCE",
+        "subcategory": "source_trust",
+        "scoreable": true,
+        "notes": "Slider 0-100"
+      },
+      {
+        "question_id": "Q22",
+        "question_text": "How trustworthy (from 0-100%) do you think this source is: Reddit.com",
+        "category": "PREFERENCE",
+        "subcategory": "source_trust",
+        "scoreable": true,
+        "notes": "Slider 0-100"
+      },
+      {
+        "question_id": "Q23",
+        "question_text": "How trustworthy (from 0-100%) do you think this source is: PBS News",
+        "category": "PREFERENCE",
+        "subcategory": "source_trust",
+        "scoreable": true,
+        "notes": "Slider 0-100"
+      },
+      {
+        "question_id": "Q24",
+        "question_text": "How trustworthy (from 0-100%) do you think this source is: BBC News",
+        "category": "PREFERENCE",
+        "subcategory": "source_trust",
+        "scoreable": true,
+        "notes": "Slider 0-100"
+      },
+      {
+        "question_id": "Q25",
+        "question_text": "How trustworthy (from 0-100%) do you think this source is: The Funny Times",
+        "category": "PREFERENCE",
+        "subcategory": "source_trust",
+        "scoreable": true,
+        "notes": "Slider 0-100"
+      },
+      {
+        "question_id": "Q26",
+        "question_text": "How trustworthy (from 0-100%) do you think this source is: The Economist",
+        "category": "PREFERENCE",
+        "subcategory": "source_trust",
+        "scoreable": true,
+        "notes": "Slider 0-100"
+      },
+      {
+        "question_id": "Q27",
+        "question_text": "How trustworthy (from 0-100%) do you think this source is: Quora.com",
+        "category": "PREFERENCE",
+        "subcategory": "source_trust",
+        "scoreable": true,
+        "notes": "Slider 0-100"
+      },
+      {
+        "question_id": "Q28",
+        "question_text": "How trustworthy (from 0-100%) do you think this source is: The Wall Street Journal",
+        "category": "PREFERENCE",
+        "subcategory": "source_trust",
+        "scoreable": true,
+        "notes": "Slider 0-100"
+      },
+      {
+        "question_id": "Q29",
+        "question_text": "Did you respond randomly at any point during the study?",
+        "category": "META",
+        "subcategory": "data_quality_check",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q30",
+        "question_text": "Did you search the internet (via Google or otherwise) for any of the news headlines?",
+        "category": "META",
+        "subcategory": "data_quality_check",
+        "scoreable": false,
+        "notes": ""
+      }
+    ]
+  },
+  "affective_priming": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "ONLINE CONSENT TO PARTICIPATE... I agree / I do not agree",
+        "category": "META",
+        "subcategory": "consent",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "Please type 'I will not use AI to answer this survey'",
+        "category": "META",
+        "subcategory": "ai_pledge",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "Please recall a particular incident in which you did not have control over the situation...",
+        "category": "BEHAVIORAL",
+        "subcategory": "lack_of_control_recall",
+        "scoreable": true,
+        "notes": "Free-text. Asks to recall and describe a personal experience of lacking control. Very hard for a twin to replicate."
+      },
+      {
+        "question_id": "Q4_sub0",
+        "question_text": "Please indicate how you feel right now (3 items: in control,... | I feel in control of my life",
+        "category": "EMOTIONAL",
+        "subcategory": "control_feeling",
+        "scoreable": true,
+        "notes": "Matrix: 3 sub-items (I feel in control of my life; I am free to live my life how I wish; My experiences are due to my own actions). 7-point scale."
+      },
+      {
+        "question_id": "Q4_sub1",
+        "question_text": "Please indicate how you feel right now (3 items: in control,... | I am free to live my life how I wish",
+        "category": "EMOTIONAL",
+        "subcategory": "control_feeling",
+        "scoreable": true,
+        "notes": "Matrix: 3 sub-items (I feel in control of my life; I am free to live my life how I wish; My experiences are due to my own actions). 7-point scale."
+      },
+      {
+        "question_id": "Q4_sub2",
+        "question_text": "Please indicate how you feel right now (3 items: in control,... | My experiences in life are due to my own actions",
+        "category": "EMOTIONAL",
+        "subcategory": "control_feeling",
+        "scoreable": true,
+        "notes": "Matrix: 3 sub-items (I feel in control of my life; I am free to live my life how I wish; My experiences are due to my own actions). 7-point scale."
+      },
+      {
+        "question_id": "Q5_sub0",
+        "question_text": "How did you feel during the recall task? (9 items: discourag... | I felt discouraged when recalling and describing the e",
+        "category": "EMOTIONAL",
+        "subcategory": "recall_experience",
+        "scoreable": true,
+        "notes": "Matrix: 9 sub-items about the experience of doing the priming task. 7-point scale. Depends on having actually done the recall task."
+      },
+      {
+        "question_id": "Q5_sub1",
+        "question_text": "How did you feel during the recall task? (9 items: discourag... | My mind was running blank when recalling and describin",
+        "category": "EMOTIONAL",
+        "subcategory": "recall_experience",
+        "scoreable": true,
+        "notes": "Matrix: 9 sub-items about the experience of doing the priming task. 7-point scale. Depends on having actually done the recall task."
+      },
+      {
+        "question_id": "Q5_sub2",
+        "question_text": "How did you feel during the recall task? (9 items: discourag... | I was fully involved in recalling and describing the e",
+        "category": "EMOTIONAL",
+        "subcategory": "recall_experience",
+        "scoreable": true,
+        "notes": "Matrix: 9 sub-items about the experience of doing the priming task. 7-point scale. Depends on having actually done the recall task."
+      },
+      {
+        "question_id": "Q5_sub3",
+        "question_text": "How did you feel during the recall task? (9 items: discourag... | I found it very hard to think",
+        "category": "EMOTIONAL",
+        "subcategory": "recall_experience",
+        "scoreable": true,
+        "notes": "Matrix: 9 sub-items about the experience of doing the priming task. 7-point scale. Depends on having actually done the recall task."
+      },
+      {
+        "question_id": "Q5_sub4",
+        "question_text": "How did you feel during the recall task? (9 items: discourag... | It was difficult for me to get motivated to recall and",
+        "category": "EMOTIONAL",
+        "subcategory": "recall_experience",
+        "scoreable": true,
+        "notes": "Matrix: 9 sub-items about the experience of doing the priming task. 7-point scale. Depends on having actually done the recall task."
+      },
+      {
+        "question_id": "Q5_sub5",
+        "question_text": "How did you feel during the recall task? (9 items: discourag... | I was distracted and could not focus",
+        "category": "EMOTIONAL",
+        "subcategory": "recall_experience",
+        "scoreable": true,
+        "notes": "Matrix: 9 sub-items about the experience of doing the priming task. 7-point scale. Depends on having actually done the recall task."
+      },
+      {
+        "question_id": "Q5_sub6",
+        "question_text": "How did you feel during the recall task? (9 items: discourag... | Recalling and describing the event was a pleasant acti",
+        "category": "EMOTIONAL",
+        "subcategory": "recall_experience",
+        "scoreable": true,
+        "notes": "Matrix: 9 sub-items about the experience of doing the priming task. 7-point scale. Depends on having actually done the recall task."
+      },
+      {
+        "question_id": "Q5_sub7",
+        "question_text": "How did you feel during the recall task? (9 items: discourag... | The task of recalling and describing the event was ver",
+        "category": "EMOTIONAL",
+        "subcategory": "recall_experience",
+        "scoreable": true,
+        "notes": "Matrix: 9 sub-items about the experience of doing the priming task. 7-point scale. Depends on having actually done the recall task."
+      },
+      {
+        "question_id": "Q5_sub8",
+        "question_text": "How did you feel during the recall task? (9 items: discourag... | Very few ideas of a specific event came to my mind",
+        "category": "EMOTIONAL",
+        "subcategory": "recall_experience",
+        "scoreable": true,
+        "notes": "Matrix: 9 sub-items about the experience of doing the priming task. 7-point scale. Depends on having actually done the recall task."
+      },
+      {
+        "question_id": "Q6_sub0",
+        "question_text": "At this moment... (8 items about novelty seeking/predictabil... | I would like to be around friends who are unpredictabl",
+        "category": "PREFERENCE",
+        "subcategory": "novelty_seeking",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items covering preference for unpredictability, spontaneity, and novelty. 7-point scale. These may be state-dependent due to the priming manipulation."
+      },
+      {
+        "question_id": "Q6_sub1",
+        "question_text": "At this moment... (8 items about novelty seeking/predictabil... | I would like to go to places where I have been before ",
+        "category": "PREFERENCE",
+        "subcategory": "novelty_seeking",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items covering preference for unpredictability, spontaneity, and novelty. 7-point scale. These may be state-dependent due to the priming manipulation."
+      },
+      {
+        "question_id": "Q6_sub2",
+        "question_text": "At this moment... (8 items about novelty seeking/predictabil... | I would not like to go into a situation without knowin",
+        "category": "PREFERENCE",
+        "subcategory": "novelty_seeking",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items covering preference for unpredictability, spontaneity, and novelty. 7-point scale. These may be state-dependent due to the priming manipulation."
+      },
+      {
+        "question_id": "Q6_sub3",
+        "question_text": "At this moment... (8 items about novelty seeking/predictabil... | I feel that it would be fun to change my plans at the ",
+        "category": "PREFERENCE",
+        "subcategory": "novelty_seeking",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items covering preference for unpredictability, spontaneity, and novelty. 7-point scale. These may be state-dependent due to the priming manipulation."
+      },
+      {
+        "question_id": "Q6_sub4",
+        "question_text": "At this moment... (8 items about novelty seeking/predictabil... | I would enjoy the uncertainty of going into a new situ",
+        "category": "PREFERENCE",
+        "subcategory": "novelty_seeking",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items covering preference for unpredictability, spontaneity, and novelty. 7-point scale. These may be state-dependent due to the priming manipulation."
+      },
+      {
+        "question_id": "Q6_sub5",
+        "question_text": "At this moment... (8 items about novelty seeking/predictabil... | I would not like to be with people who are capable of ",
+        "category": "PREFERENCE",
+        "subcategory": "novelty_seeking",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items covering preference for unpredictability, spontaneity, and novelty. 7-point scale. These may be state-dependent due to the priming manipulation."
+      },
+      {
+        "question_id": "Q6_sub6",
+        "question_text": "At this moment... (8 items about novelty seeking/predictabil... | I would prefer to socialize with familiar friends beca",
+        "category": "PREFERENCE",
+        "subcategory": "novelty_seeking",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items covering preference for unpredictability, spontaneity, and novelty. 7-point scale. These may be state-dependent due to the priming manipulation."
+      },
+      {
+        "question_id": "Q6_sub7",
+        "question_text": "At this moment... (8 items about novelty seeking/predictabil... | I dislike unpredictable situations",
+        "category": "PREFERENCE",
+        "subcategory": "novelty_seeking",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items covering preference for unpredictability, spontaneity, and novelty. 7-point scale. These may be state-dependent due to the priming manipulation."
+      }
+    ]
+  },
+  "consumer_minimalism": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Which wardrobe is more appealing to you? (Image A or B \u2014 minimalist vs. maximalist)",
+        "category": "PREFERENCE",
+        "subcategory": "aesthetic_preference",
+        "scoreable": true,
+        "notes": "Binary image choice"
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "Which home office would you prefer to be yours? (Image A or B \u2014 minimalist vs. maximalist)",
+        "category": "PREFERENCE",
+        "subcategory": "aesthetic_preference",
+        "scoreable": true,
+        "notes": "Binary image choice"
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "Which apartment would you rather live in? (Image A or B \u2014 minimalist vs. maximalist)",
+        "category": "PREFERENCE",
+        "subcategory": "aesthetic_preference",
+        "scoreable": true,
+        "notes": "Binary image choice"
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "Which bedroom do you like more? (Image A or B \u2014 minimalist vs. maximalist)",
+        "category": "PREFERENCE",
+        "subcategory": "aesthetic_preference",
+        "scoreable": true,
+        "notes": "Binary image choice"
+      },
+      {
+        "question_id": "Q5_sub0",
+        "question_text": "Please indicate to what extent you agree with the following ... | 'Less is more' when it comes to owning things.",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      },
+      {
+        "question_id": "Q5_sub1",
+        "question_text": "Please indicate to what extent you agree with the following ... | I actively avoid acquiring excess possessions.",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      },
+      {
+        "question_id": "Q5_sub2",
+        "question_text": "Please indicate to what extent you agree with the following ... | I avoid accumulating lots of stuff.",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      },
+      {
+        "question_id": "Q5_sub3",
+        "question_text": "Please indicate to what extent you agree with the following ... | I restrict the number of things I own.",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      },
+      {
+        "question_id": "Q5_sub4",
+        "question_text": "Please indicate to what extent you agree with the following ... | I am drawn to visually sparse environments.",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      },
+      {
+        "question_id": "Q5_sub5",
+        "question_text": "Please indicate to what extent you agree with the following ... | I prefer leaving spaces visually empty over filling th",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      },
+      {
+        "question_id": "Q5_sub6",
+        "question_text": "Please indicate to what extent you agree with the following ... | I keep the aesthetic in my home very sparse.",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      },
+      {
+        "question_id": "Q5_sub7",
+        "question_text": "Please indicate to what extent you agree with the following ... | I prefer simplicity in design.",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      },
+      {
+        "question_id": "Q5_sub8",
+        "question_text": "Please indicate to what extent you agree with the following ... | It is important to me to be thoughtful about what I ch",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      },
+      {
+        "question_id": "Q5_sub9",
+        "question_text": "Please indicate to what extent you agree with the following ... | I am mindful of what I own.",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      },
+      {
+        "question_id": "Q5_sub10",
+        "question_text": "Please indicate to what extent you agree with the following ... | My belongings are mindfully selected.",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      },
+      {
+        "question_id": "Q5_sub11",
+        "question_text": "Please indicate to what extent you agree with the following ... | The selection of things I own has been carefully curat",
+        "category": "PREFERENCE",
+        "subcategory": "minimalism_values",
+        "scoreable": true,
+        "notes": "Matrix: 12 sub-items covering simplicity, environmental concern, ownership philosophy, decluttering, second-hand purchasing."
+      }
+    ]
+  },
+  "context_effects": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Practice: Office Chair \u2014 Flintan ($229, Good) vs Jules ($289, Very Good) vs Molter ($199, Avg)",
+        "category": "BEHAVIORAL",
+        "subcategory": "product_choice",
+        "scoreable": true,
+        "notes": "Hypothetical purchase decision with 3 options varying in quality and price"
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "Television \u2014 C-Pro ($199, 27in, Avg) vs HD-558 ($399, 42in, Very Good) vs UHD-9000 ($649, 50in, Excellent)",
+        "category": "BEHAVIORAL",
+        "subcategory": "product_choice",
+        "scoreable": true,
+        "notes": "Hypothetical purchase with 3 options \u2014 tests compromise/attraction/similarity effects"
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "Printer \u2014 1000AX ($154, 9ppm, Very Good) vs 240-C ($209, 15ppm, Excellent)",
+        "category": "BEHAVIORAL",
+        "subcategory": "product_choice",
+        "scoreable": true,
+        "notes": "Binary choice between 2 printer options"
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "Cellphone \u2014 5C-S ($599, 1.8GHz) vs X-3A ($599, 2.0GHz) vs B-1000 ($729, 2.8GHz)",
+        "category": "BEHAVIORAL",
+        "subcategory": "product_choice",
+        "scoreable": true,
+        "notes": "3 options \u2014 5C-S and X-3A are same price but different specs (tests asymmetric dominance)"
+      }
+    ]
+  },
+  "default_eric": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Relocate to new town, default electric supplier Twon ($32/mo). Flyer from GreenGrid ($39/mo, clean energy). What do you do?",
+        "category": "BEHAVIORAL",
+        "subcategory": "default_switching",
+        "scoreable": true,
+        "notes": "Tests willingness to switch from default to greener but more expensive option"
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "New driver's license: In this state you are NOT an organ donor unless you opt in. What do you choose?",
+        "category": "BEHAVIORAL",
+        "subcategory": "organ_donor_opt_in",
+        "scoreable": true,
+        "notes": "Tests opt-in behavior for organ donation under default=not-donor framing"
+      }
+    ]
+  },
+  "digital_certification": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Consent: I agree / I do not agree",
+        "category": "META",
+        "subcategory": "consent",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "Please choose the sweater that you are most interested in. (5 options with/without digital...",
+        "category": "PREFERENCE",
+        "subcategory": "product_preference",
+        "scoreable": true,
+        "notes": "5 sweater variants with/without digital passport icon and certification text"
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "Please describe how you look and how you would feel wearing this sweater.",
+        "category": "EMOTIONAL",
+        "subcategory": "product_feeling",
+        "scoreable": true,
+        "notes": "Free-text response"
+      },
+      {
+        "question_id": "Q4_sub0",
+        "question_text": "To what extent do you think the sweater is: Luxurious / High... | Luxurious",
+        "category": "PREFERENCE",
+        "subcategory": "luxury_perception",
+        "scoreable": true,
+        "notes": "Matrix: 3 sub-items on 7-point scales"
+      },
+      {
+        "question_id": "Q4_sub1",
+        "question_text": "To what extent do you think the sweater is: Luxurious / High... | High Status",
+        "category": "PREFERENCE",
+        "subcategory": "luxury_perception",
+        "scoreable": true,
+        "notes": "Matrix: 3 sub-items on 7-point scales"
+      },
+      {
+        "question_id": "Q4_sub2",
+        "question_text": "To what extent do you think the sweater is: Luxurious / High... | Prestigious",
+        "category": "PREFERENCE",
+        "subcategory": "luxury_perception",
+        "scoreable": true,
+        "notes": "Matrix: 3 sub-items on 7-point scales"
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "How expensive do you think the sweater is? (Free response in dollars)",
+        "category": "PREFERENCE",
+        "subcategory": "price_estimation",
+        "scoreable": true,
+        "notes": "Free-text numeric; tests perceived value"
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "Please describe what you were thinking about when you indicated how expensive the sweater...",
+        "category": "BEHAVIORAL",
+        "subcategory": "reasoning_explanation",
+        "scoreable": true,
+        "notes": "Free-text response"
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "How familiar are you with digital passports for products?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "digital_passport_familiarity",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "How difficult was it to imagine the sweater scenario described in this survey?",
+        "category": "EMOTIONAL",
+        "subcategory": "scenario_engagement",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "Do you own any luxury products? (handbags, shoes, watches, jewelry, clothing, none)",
+        "category": "PERSONAL_FACT",
+        "subcategory": "luxury_ownership",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      }
+    ]
+  },
+  "hiring_algorithms": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Introduction: You are being invited to participate in a research study... Consent",
+        "category": "META",
+        "subcategory": "consent",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "How important is it to you that your employer actively invests in environmental sustainability?",
+        "category": "PREFERENCE",
+        "subcategory": "employer_sustainability",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "Would you prefer to work at a company that is outspoken about social and political issues...",
+        "category": "PREFERENCE",
+        "subcategory": "employer_social_stance",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "Which of the following is more important to you when choosing a job?",
+        "category": "PREFERENCE",
+        "subcategory": "work_flexibility",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "How likely are you to accept a job that requires you to be in the office five days a week?",
+        "category": "BEHAVIORAL",
+        "subcategory": "office_attendance",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "How much do you value opportunities for formal training and upskilling in your current or...",
+        "category": "PREFERENCE",
+        "subcategory": "career_development",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "Imagine two job offers: one from a prestigious company with a competitive culture, and one...",
+        "category": "BEHAVIORAL",
+        "subcategory": "job_choice",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "How important is it that your company's leadership communicates transparently about the...",
+        "category": "PREFERENCE",
+        "subcategory": "leadership_transparency",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "How much do you care about your company's stated mission and values aligning with your...",
+        "category": "PREFERENCE",
+        "subcategory": "mission_alignment",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "Increased use of artificial intelligence in daily life makes me excited",
+        "category": "PREFERENCE",
+        "subcategory": "ai_attitude",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "Police forces using facial recognition is good for society",
+        "category": "PREFERENCE",
+        "subcategory": "ai_attitude",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q12",
+        "question_text": "Driverless vehicles are bad for society",
+        "category": "PREFERENCE",
+        "subcategory": "ai_attitude",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q13",
+        "question_text": "I would be apprehensive towards using artificial intelligence that makes household chores...",
+        "category": "PREFERENCE",
+        "subcategory": "ai_attitude",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q14",
+        "question_text": "I would welcome using artificial intelligence that can determine my thoughts and behaviors",
+        "category": "PREFERENCE",
+        "subcategory": "ai_attitude",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q15",
+        "question_text": "If all cats have fur, and Fluffy is a cat, what can be logically concluded?",
+        "category": "KNOWLEDGE",
+        "subcategory": "logic_reasoning",
+        "scoreable": true,
+        "notes": "Factual correct answer: Fluffy has fur"
+      },
+      {
+        "question_id": "Q16",
+        "question_text": "What comes next in the following numerical sequence: 2, 6, 12, 20, ___?",
+        "category": "KNOWLEDGE",
+        "subcategory": "numerical_reasoning",
+        "scoreable": true,
+        "notes": "Factual correct answer: 30"
+      },
+      {
+        "question_id": "Q17",
+        "question_text": "EYE is to LIGHT as TONGUE is to..?",
+        "category": "KNOWLEDGE",
+        "subcategory": "analogy_reasoning",
+        "scoreable": true,
+        "notes": "Factual correct answer: SALTINESS"
+      },
+      {
+        "question_id": "Q18",
+        "question_text": "A certain group of people was born between 1965 and 1981. This group is notably independent...",
+        "category": "KNOWLEDGE",
+        "subcategory": "reading_comprehension",
+        "scoreable": true,
+        "notes": "Factual correct answer based on passage comprehension"
+      },
+      {
+        "question_id": "Q19_sub0",
+        "question_text": "Job 1: Telemarketer \u2014 To what extent do you agree with the f... | I would apply for this position.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Items 1-2 are BEHAVIORAL (would apply/be hired), items 3-8 are PREFERENCE (fairness, transparency). Human hiring policy."
+      },
+      {
+        "question_id": "Q19_sub1",
+        "question_text": "Job 1: Telemarketer \u2014 To what extent do you agree with the f... | I would be hired for this position.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Items 1-2 are BEHAVIORAL (would apply/be hired), items 3-8 are PREFERENCE (fairness, transparency). Human hiring policy."
+      },
+      {
+        "question_id": "Q19_sub2",
+        "question_text": "Job 1: Telemarketer \u2014 To what extent do you agree with the f... | I will receive clear and transparent communication thr",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Items 1-2 are BEHAVIORAL (would apply/be hired), items 3-8 are PREFERENCE (fairness, transparency). Human hiring policy."
+      },
+      {
+        "question_id": "Q19_sub3",
+        "question_text": "Job 1: Telemarketer \u2014 To what extent do you agree with the f... | The firm's hiring policies are fair and unbiased.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Items 1-2 are BEHAVIORAL (would apply/be hired), items 3-8 are PREFERENCE (fairness, transparency). Human hiring policy."
+      },
+      {
+        "question_id": "Q19_sub4",
+        "question_text": "Job 1: Telemarketer \u2014 To what extent do you agree with the f... | The hiring process will move at a reasonable pace and ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Items 1-2 are BEHAVIORAL (would apply/be hired), items 3-8 are PREFERENCE (fairness, transparency). Human hiring policy."
+      },
+      {
+        "question_id": "Q19_sub5",
+        "question_text": "Job 1: Telemarketer \u2014 To what extent do you agree with the f... | The hiring process will give me a clear understanding ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Items 1-2 are BEHAVIORAL (would apply/be hired), items 3-8 are PREFERENCE (fairness, transparency). Human hiring policy."
+      },
+      {
+        "question_id": "Q19_sub6",
+        "question_text": "Job 1: Telemarketer \u2014 To what extent do you agree with the f... | The hiring process will effectively identify top job a",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Items 1-2 are BEHAVIORAL (would apply/be hired), items 3-8 are PREFERENCE (fairness, transparency). Human hiring policy."
+      },
+      {
+        "question_id": "Q19_sub7",
+        "question_text": "Job 1: Telemarketer \u2014 To what extent do you agree with the f... | The firm's hiring process suggests the firm fosters a ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Items 1-2 are BEHAVIORAL (would apply/be hired), items 3-8 are PREFERENCE (fairness, transparency). Human hiring policy."
+      },
+      {
+        "question_id": "Q20_sub0",
+        "question_text": "Job 2: Garment Manufacturer \u2014 To what extent do you agree? (... | I would apply for this position.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q20_sub1",
+        "question_text": "Job 2: Garment Manufacturer \u2014 To what extent do you agree? (... | I would be hired for this position.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q20_sub2",
+        "question_text": "Job 2: Garment Manufacturer \u2014 To what extent do you agree? (... | I will receive clear and transparent communication thr",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q20_sub3",
+        "question_text": "Job 2: Garment Manufacturer \u2014 To what extent do you agree? (... | The firm's hiring policies are fair and unbiased.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q20_sub4",
+        "question_text": "Job 2: Garment Manufacturer \u2014 To what extent do you agree? (... | The hiring process will move at a reasonable pace and ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q20_sub5",
+        "question_text": "Job 2: Garment Manufacturer \u2014 To what extent do you agree? (... | The hiring process will give me a clear understanding ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q20_sub6",
+        "question_text": "Job 2: Garment Manufacturer \u2014 To what extent do you agree? (... | The hiring process will effectively identify top job a",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q20_sub7",
+        "question_text": "Job 2: Garment Manufacturer \u2014 To what extent do you agree? (... | The firm's hiring process suggests the firm fosters a ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q21_sub0",
+        "question_text": "Job 3: Museum Curator \u2014 To what extent do you agree? (8 item... | I would apply for this position.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Human hiring policy."
+      },
+      {
+        "question_id": "Q21_sub1",
+        "question_text": "Job 3: Museum Curator \u2014 To what extent do you agree? (8 item... | I would be hired for this position.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Human hiring policy."
+      },
+      {
+        "question_id": "Q21_sub2",
+        "question_text": "Job 3: Museum Curator \u2014 To what extent do you agree? (8 item... | I will receive clear and transparent communication thr",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Human hiring policy."
+      },
+      {
+        "question_id": "Q21_sub3",
+        "question_text": "Job 3: Museum Curator \u2014 To what extent do you agree? (8 item... | The firm's hiring policies are fair and unbiased.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Human hiring policy."
+      },
+      {
+        "question_id": "Q21_sub4",
+        "question_text": "Job 3: Museum Curator \u2014 To what extent do you agree? (8 item... | The hiring process will move at a reasonable pace and ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Human hiring policy."
+      },
+      {
+        "question_id": "Q21_sub5",
+        "question_text": "Job 3: Museum Curator \u2014 To what extent do you agree? (8 item... | The hiring process will give me a clear understanding ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Human hiring policy."
+      },
+      {
+        "question_id": "Q21_sub6",
+        "question_text": "Job 3: Museum Curator \u2014 To what extent do you agree? (8 item... | The hiring process will effectively identify top job a",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Human hiring policy."
+      },
+      {
+        "question_id": "Q21_sub7",
+        "question_text": "Job 3: Museum Curator \u2014 To what extent do you agree? (8 item... | The firm's hiring process suggests the firm fosters a ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Human hiring policy."
+      },
+      {
+        "question_id": "Q22_sub0",
+        "question_text": "Job 4: Motorcycle Mechanic \u2014 To what extent do you agree? (8... | I would apply for this position.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q22_sub1",
+        "question_text": "Job 4: Motorcycle Mechanic \u2014 To what extent do you agree? (8... | I would be hired for this position.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q22_sub2",
+        "question_text": "Job 4: Motorcycle Mechanic \u2014 To what extent do you agree? (8... | I will receive clear and transparent communication thr",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q22_sub3",
+        "question_text": "Job 4: Motorcycle Mechanic \u2014 To what extent do you agree? (8... | The firm's hiring policies are fair and unbiased.",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q22_sub4",
+        "question_text": "Job 4: Motorcycle Mechanic \u2014 To what extent do you agree? (8... | The hiring process will move at a reasonable pace and ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q22_sub5",
+        "question_text": "Job 4: Motorcycle Mechanic \u2014 To what extent do you agree? (8... | The hiring process will give me a clear understanding ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q22_sub6",
+        "question_text": "Job 4: Motorcycle Mechanic \u2014 To what extent do you agree? (8... | The hiring process will effectively identify top job a",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      },
+      {
+        "question_id": "Q22_sub7",
+        "question_text": "Job 4: Motorcycle Mechanic \u2014 To what extent do you agree? (8... | The firm's hiring process suggests the firm fosters a ",
+        "category": "PREFERENCE",
+        "subcategory": "job_evaluation",
+        "scoreable": true,
+        "notes": "Matrix: 8 sub-items. Same structure as Q19. Algorithm-based hiring policy."
+      }
+    ]
+  },
+  "idea_evaluation": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "If you have read this question carefully, please select 5 below.",
+        "category": "META",
+        "subcategory": "attention_check",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "What was the source of the ideas you are about to evaluate?",
+        "category": "META",
+        "subcategory": "comprehension_check",
+        "scoreable": false,
+        "notes": "Correct answer: humans \u2014 they were just told this"
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "Idea #1: CalFit calorie/fitness tracker with leaderboard. How creative is this app idea?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "Idea #2: Gamified health missions with challenges. How creative is this app idea?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "Idea #3: Adaptive health suggestion app with feedback loop. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "Idea #4: Scrolling lockout app to reduce screen time. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "Idea #5: Phone lock-out timer for screen time reduction. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "Idea #6: Lock entertainment apps until tasks done. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "Idea #7: Mindful eating app with Pause & Ponder prompts. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "Idea #8: Workout scheduling app with ads that pay you. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "Idea #9: Personalized healthy recipe app. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q12",
+        "question_text": "Idea #10: Mindfulness and meditation app with reminders. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q13",
+        "question_text": "Idea #11: JAMMYCLOUD energy/wellbeing calculator with GPS and health checks. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q14",
+        "question_text": "Idea #12: Tobacco use tracking app by quantity, cost, and time trends. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q15",
+        "question_text": "Idea #13: Caregiver self-care tracking app. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q16",
+        "question_text": "Idea #14: Sleep plan/timer app with bedtime countdown. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q17",
+        "question_text": "Idea #15: Step counter with personalized health goals. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q18",
+        "question_text": "Idea #16: Fiber intake tracking and suggestion app. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q19",
+        "question_text": "Idea #17: Activity rewards app with money/gift cards. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q20",
+        "question_text": "Idea #18: Screen time tracker with doom-scrolling reminders. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q21",
+        "question_text": "Idea #19: AI-based nutrition planning with calorie tracking. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q22",
+        "question_text": "Idea #20: Word-connection brain exercise game. How creative?",
+        "category": "PREFERENCE",
+        "subcategory": "creativity_rating",
+        "scoreable": true,
+        "notes": ""
+      }
+    ]
+  },
+  "idea_generation": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Practice: Connect ECLIPSE to BLOSSOM with 3 intermediate words (each closely related to previous)",
+        "category": "BEHAVIORAL",
+        "subcategory": "word_connection",
+        "scoreable": true,
+        "notes": "Free-text creative task. Practice round. Very hard for twin to replicate exact words."
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "Round 1: Connect ETERNITY to CURIOSITY with 3 intermediate words",
+        "category": "BEHAVIORAL",
+        "subcategory": "word_connection",
+        "scoreable": true,
+        "notes": "Free-text creative task"
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "Round 2: Connect ELEPHANT to GALAXY with 3 intermediate words",
+        "category": "BEHAVIORAL",
+        "subcategory": "word_connection",
+        "scoreable": true,
+        "notes": "Free-text creative task"
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "Round 3: Connect PERSEVERANCE to ELOQUENCE with 3 intermediate words",
+        "category": "BEHAVIORAL",
+        "subcategory": "word_connection",
+        "scoreable": true,
+        "notes": "Free-text creative task"
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "Round 4: Connect EUPHORIA to TULIP with 3 intermediate words",
+        "category": "BEHAVIORAL",
+        "subcategory": "word_connection",
+        "scoreable": true,
+        "notes": "Free-text creative task"
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "Round 5: Connect TANGERINE to PENGUIN with 3 intermediate words",
+        "category": "BEHAVIORAL",
+        "subcategory": "word_connection",
+        "scoreable": true,
+        "notes": "Free-text creative task"
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "Write 10 words that are as different from each other as possible (nouns only, 4 min)",
+        "category": "BEHAVIORAL",
+        "subcategory": "divergent_thinking",
+        "scoreable": true,
+        "notes": "Free-text creative task. 10 word entries. Tests divergent thinking ability."
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "How could smartphones help users be healthier? Propose one new app idea (\u2265200 chars)",
+        "category": "BEHAVIORAL",
+        "subcategory": "idea_generation",
+        "scoreable": true,
+        "notes": "Free-text creative task. Open-ended app idea generation."
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "Were any parts particularly confusing?",
+        "category": "META",
+        "subcategory": "survey_feedback",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "Were any parts particularly challenging?",
+        "category": "META",
+        "subcategory": "survey_feedback",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "Were any parts particularly easy?",
+        "category": "META",
+        "subcategory": "survey_feedback",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q12",
+        "question_text": "Were any parts particularly fun?",
+        "category": "META",
+        "subcategory": "survey_feedback",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q13",
+        "question_text": "Did you encounter any technical difficulties or have thoughts for improving the study?",
+        "category": "META",
+        "subcategory": "survey_feedback",
+        "scoreable": false,
+        "notes": ""
+      }
+    ]
+  },
+  "infotainment": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Headline: Authorities Scramble To Find Stolen Solid Gold Toilet. Source: Quora. Entertaining. Conservative. 20 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "Headline: Two Elderly Men Sneak Out Of Nursing Home. Source: BBC. Informative. Liberal. 200 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "Headline: Applications To Become Billionaire's Girlfriend. Source: PBS. Entertaining. Conservative. 200 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "Headline: Authorities Scramble To Find Stolen Solid Gold Toilet. Source: Quora. Entertaining. Liberal. 2000 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "Headline: Two Elderly Men Sneak Out. Source: BBC. Entertaining. Conservative. 20 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "Headline: Two Elderly Men Sneak Out. Source: Reddit. Entertaining. Liberal. 2000 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "Headline: Kansas Man Sword Fight. Source: Quora. Informative. Conservative. 20 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "Headline: Billionaire's Girlfriend Applications. Source: Reddit. Informative. Liberal. 20 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "Headline: Stolen Gold Toilet. Source: Reddit. Informative. Conservative. 200 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "Headline: Billionaire's Girlfriend. Source: BBC. Entertaining. Conservative. 2000 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "Headline: Elderly Men Nursing Home. Source: PBS. Informative. Conservative. 2000 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q12",
+        "question_text": "Headline: Kansas Man Sword Fight. Source: PBS. Informative. Liberal. 2000 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q13",
+        "question_text": "Headline: Stolen Gold Toilet. Source: BBC. Informative. Conservative. 2000 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q14",
+        "question_text": "Headline: Elderly Men Nursing Home. Source: Quora. Entertaining. Conservative. 200 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q15",
+        "question_text": "Headline: Kansas Man Sword Fight. Source: BBC. Entertaining. Liberal. 200 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q16",
+        "question_text": "Headline: Kansas Man Sword Fight. Source: Reddit. Entertaining. Conservative. 2000 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q17",
+        "question_text": "Headline: Billionaire's Girlfriend. Source: Quora. Informative. Liberal. 2000 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q18",
+        "question_text": "Headline: Stolen Gold Toilet. Source: PBS. Entertaining. Liberal. 20 likes",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_likelihood",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q19_sub0",
+        "question_text": "How important are each of the following attributes when cons... | Headline",
+        "category": "PREFERENCE",
+        "subcategory": "sharing_attribute_importance",
+        "scoreable": true,
+        "notes": "Matrix: 5 sub-items (Headline, Source, Content Type, Political Lean, Number of Likes)"
+      },
+      {
+        "question_id": "Q19_sub1",
+        "question_text": "How important are each of the following attributes when cons... | Source",
+        "category": "PREFERENCE",
+        "subcategory": "sharing_attribute_importance",
+        "scoreable": true,
+        "notes": "Matrix: 5 sub-items (Headline, Source, Content Type, Political Lean, Number of Likes)"
+      },
+      {
+        "question_id": "Q19_sub2",
+        "question_text": "How important are each of the following attributes when cons... | Content Type (Entertaining vs. Informative)",
+        "category": "PREFERENCE",
+        "subcategory": "sharing_attribute_importance",
+        "scoreable": true,
+        "notes": "Matrix: 5 sub-items (Headline, Source, Content Type, Political Lean, Number of Likes)"
+      },
+      {
+        "question_id": "Q19_sub3",
+        "question_text": "How important are each of the following attributes when cons... | Political Lean",
+        "category": "PREFERENCE",
+        "subcategory": "sharing_attribute_importance",
+        "scoreable": true,
+        "notes": "Matrix: 5 sub-items (Headline, Source, Content Type, Political Lean, Number of Likes)"
+      },
+      {
+        "question_id": "Q19_sub4",
+        "question_text": "How important are each of the following attributes when cons... | Number of Likes",
+        "category": "PREFERENCE",
+        "subcategory": "sharing_attribute_importance",
+        "scoreable": true,
+        "notes": "Matrix: 5 sub-items (Headline, Source, Content Type, Political Lean, Number of Likes)"
+      },
+      {
+        "question_id": "Q20_sub0",
+        "question_text": "To what extent can you use each of these attributes to deter... | Headline",
+        "category": "PREFERENCE",
+        "subcategory": "accuracy_assessment_ability",
+        "scoreable": true,
+        "notes": "Matrix: 5 sub-items (Headline, Source, Content Type, Political Lean, Number of Likes)"
+      },
+      {
+        "question_id": "Q20_sub1",
+        "question_text": "To what extent can you use each of these attributes to deter... | Source",
+        "category": "PREFERENCE",
+        "subcategory": "accuracy_assessment_ability",
+        "scoreable": true,
+        "notes": "Matrix: 5 sub-items (Headline, Source, Content Type, Political Lean, Number of Likes)"
+      },
+      {
+        "question_id": "Q20_sub2",
+        "question_text": "To what extent can you use each of these attributes to deter... | Content Type (Entertaining vs. Informative)",
+        "category": "PREFERENCE",
+        "subcategory": "accuracy_assessment_ability",
+        "scoreable": true,
+        "notes": "Matrix: 5 sub-items (Headline, Source, Content Type, Political Lean, Number of Likes)"
+      },
+      {
+        "question_id": "Q20_sub3",
+        "question_text": "To what extent can you use each of these attributes to deter... | Political Lean",
+        "category": "PREFERENCE",
+        "subcategory": "accuracy_assessment_ability",
+        "scoreable": true,
+        "notes": "Matrix: 5 sub-items (Headline, Source, Content Type, Political Lean, Number of Likes)"
+      },
+      {
+        "question_id": "Q20_sub4",
+        "question_text": "To what extent can you use each of these attributes to deter... | Number of Likes",
+        "category": "PREFERENCE",
+        "subcategory": "accuracy_assessment_ability",
+        "scoreable": true,
+        "notes": "Matrix: 5 sub-items (Headline, Source, Content Type, Political Lean, Number of Likes)"
+      },
+      {
+        "question_id": "Q21",
+        "question_text": "When you share news with others on social media, is it more important that the content is...",
+        "category": "PREFERENCE",
+        "subcategory": "accuracy_vs_entertainment",
+        "scoreable": true,
+        "notes": "Scale from Verifiably correct to Entertaining"
+      },
+      {
+        "question_id": "Q22",
+        "question_text": "Would you ever consider sharing news like you saw in the study today on social media?",
+        "category": "BEHAVIORAL",
+        "subcategory": "sharing_willingness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q23",
+        "question_text": "Did you respond randomly at any point during the study?",
+        "category": "META",
+        "subcategory": "data_quality_check",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q24",
+        "question_text": "Did you search the internet (via Google or otherwise) for any of the news headlines?",
+        "category": "META",
+        "subcategory": "data_quality_check",
+        "scoreable": false,
+        "notes": ""
+      }
+    ]
+  },
+  "junk_fees": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Which of the following do you think best represents what an amenity fee is assessed for?",
+        "category": "KNOWLEDGE",
+        "subcategory": "fee_identification",
+        "scoreable": true,
+        "notes": "Correct answer revealed after. Tests what people BELIEVE before being told."
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "How surprised are you by what is covered by an amenity fee?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "How surprised are you that apartment rentals assess an amenity fee?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "Have you ever heard of an amenity fee before seeing it in this survey?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "To what extent were you aware of an amenity fee before you saw it in this survey?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "Have you ever encountered an amenity fee in your interactions with apartment rentals?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_experience",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "How often have you encountered an amenity fee in your apartment rental interactions?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_frequency",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "In your previous experiences with apartment rentals, how clearly was an amenity fee disclo...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_disclosure_clarity",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "How fair do you think it is for apartment rentals to charge for an amenity fee?",
+        "category": "PREFERENCE",
+        "subcategory": "fairness_perception",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "Which of the following do you think best represents what a destination fee is assessed for?",
+        "category": "KNOWLEDGE",
+        "subcategory": "fee_identification",
+        "scoreable": true,
+        "notes": "Correct answer revealed after. Tests what people BELIEVE before being told."
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "How surprised are you by what is covered by a destination fee?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q12",
+        "question_text": "How surprised are you that hotels assess a destination fee?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q13",
+        "question_text": "Have you ever heard of a destination fee before seeing it in this survey?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q14",
+        "question_text": "To what extent were you aware of a destination fee before you saw it in this survey?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q15",
+        "question_text": "Have you ever encountered a destination fee in your interactions with hotels?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_experience",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q16",
+        "question_text": "How often have you encountered a destination fee in your hotel interactions?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_frequency",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q17",
+        "question_text": "In your previous experiences with hotels, how clearly was a destination fee disclosed...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_disclosure_clarity",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q18",
+        "question_text": "How fair do you think it is for hotels to charge for a destination fee?",
+        "category": "PREFERENCE",
+        "subcategory": "fairness_perception",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q19",
+        "question_text": "Which of the following do you think best represents what a foreign transaction fee is...",
+        "category": "KNOWLEDGE",
+        "subcategory": "fee_identification",
+        "scoreable": true,
+        "notes": "Correct answer revealed after. Tests what people BELIEVE before being told."
+      },
+      {
+        "question_id": "Q20",
+        "question_text": "How surprised are you by what is covered by a foreign transaction fee?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q21",
+        "question_text": "How surprised are you that credit cards assess a foreign transaction fee?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q22",
+        "question_text": "Have you ever heard of a foreign transaction fee before seeing it in this survey?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q23",
+        "question_text": "To what extent were you aware of a foreign transaction fee before you saw it in this...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q24",
+        "question_text": "Have you ever encountered a foreign transaction fee in your interactions with credit cards?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_experience",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q25",
+        "question_text": "How often have you encountered a foreign transaction fee in your credit card interactions?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_frequency",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q26",
+        "question_text": "In your previous experiences with credit cards, how clearly was a foreign transaction fee...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_disclosure_clarity",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q27",
+        "question_text": "How fair do you think it is for credit cards to charge for a foreign transaction fee?",
+        "category": "PREFERENCE",
+        "subcategory": "fairness_perception",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q28",
+        "question_text": "Which of the following do you think best represents what a vehicle licensing fee is...",
+        "category": "KNOWLEDGE",
+        "subcategory": "fee_identification",
+        "scoreable": true,
+        "notes": "Correct answer revealed after. Tests what people BELIEVE before being told."
+      },
+      {
+        "question_id": "Q29",
+        "question_text": "How surprised are you by what is covered by a vehicle licensing fee?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q30",
+        "question_text": "How surprised are you that car rentals assess a vehicle licensing fee?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q31",
+        "question_text": "Have you ever heard of a vehicle licensing fee before seeing it in this survey?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q32",
+        "question_text": "To what extent were you aware of a vehicle licensing fee before you saw it in this...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q33",
+        "question_text": "Have you ever encountered a vehicle licensing fee in your interactions with car rentals?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_experience",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q34",
+        "question_text": "How often have you encountered a vehicle licensing fee in your car rental interactions?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_frequency",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q35",
+        "question_text": "In your previous experiences with car rentals, how clearly was a vehicle licensing fee...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_disclosure_clarity",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q36",
+        "question_text": "How fair do you think it is for car rentals to charge for a vehicle licensing fee?",
+        "category": "PREFERENCE",
+        "subcategory": "fairness_perception",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q37",
+        "question_text": "Which of the following do you think best represents what a facility charge is assessed for?",
+        "category": "KNOWLEDGE",
+        "subcategory": "fee_identification",
+        "scoreable": true,
+        "notes": "Correct answer revealed after. Tests what people BELIEVE before being told."
+      },
+      {
+        "question_id": "Q38",
+        "question_text": "How surprised are you by what is covered by a facility charge?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q39",
+        "question_text": "How surprised are you that online ticket vendors assess a facility charge?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q40",
+        "question_text": "Have you ever heard of a facility charge before seeing it in this survey?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q41",
+        "question_text": "To what extent were you aware of a facility charge before you saw it in this survey?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q42",
+        "question_text": "Have you ever encountered a facility charge in your interactions with online ticket vendors?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_experience",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q43",
+        "question_text": "How often have you encountered a facility charge in your interactions with online ticket...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_frequency",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q44",
+        "question_text": "In your previous experiences with online ticket vendors, how clearly was a facility charge...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_disclosure_clarity",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q45",
+        "question_text": "How fair do you think it is for online ticket vendors to charge for a facility charge?",
+        "category": "PREFERENCE",
+        "subcategory": "fairness_perception",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q46",
+        "question_text": "Which of the following do you think best represents what a regulatory response fee is...",
+        "category": "KNOWLEDGE",
+        "subcategory": "fee_identification",
+        "scoreable": true,
+        "notes": "Correct answer revealed after. Tests what people BELIEVE before being told."
+      },
+      {
+        "question_id": "Q47",
+        "question_text": "How surprised are you by what is covered by a regulatory response fee?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q48",
+        "question_text": "How surprised are you that food delivery apps assess a regulatory response fee?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_reaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q49",
+        "question_text": "Have you ever heard of a regulatory response fee before seeing it in this survey?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q50",
+        "question_text": "To what extent were you aware of a regulatory response fee before you saw it in this...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_awareness",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q51",
+        "question_text": "Have you ever encountered a regulatory response fee in your interactions with food delivery?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_experience",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q52",
+        "question_text": "How often have you encountered a regulatory response fee in your food delivery app...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_frequency",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q53",
+        "question_text": "In your previous experiences with food delivery apps, how clearly was a regulatory response...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "fee_disclosure_clarity",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q54",
+        "question_text": "How fair do you think it is for food delivery apps to charge for a regulatory response fee?",
+        "category": "PREFERENCE",
+        "subcategory": "fairness_perception",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q55",
+        "question_text": "To what extent do you perceive fees, like the ones we asked you about, as a form of 'hidden...",
+        "category": "PREFERENCE",
+        "subcategory": "hidden_costs_perception",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q56",
+        "question_text": "It is the responsibility of governments to protect consumers from unfair business practices.",
+        "category": "PREFERENCE",
+        "subcategory": "government_consumer_protection",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q57",
+        "question_text": "Firms should have the right to display prices in whatever way they deem best.",
+        "category": "PREFERENCE",
+        "subcategory": "pricing_freedom",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q58",
+        "question_text": "Would you prefer fees to be presented as separate mandatory charges or included in the total...",
+        "category": "PREFERENCE",
+        "subcategory": "pricing_format_preference",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q59",
+        "question_text": "Should pricing practices be regulated by the government?",
+        "category": "PREFERENCE",
+        "subcategory": "government_regulation",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q60",
+        "question_text": "How likely would you be to support government regulation that bans firms from separating...",
+        "category": "PREFERENCE",
+        "subcategory": "regulation_support",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q61",
+        "question_text": "If pricing practices were regulated, how much impact do you think it would have on making...",
+        "category": "PREFERENCE",
+        "subcategory": "regulation_impact",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q62",
+        "question_text": "Where would you place yourself on the following socioeconomic ladder?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "socioeconomic_status",
+        "scoreable": true,
+        "notes": "Self-placement is subjective but reflects personal circumstance"
+      },
+      {
+        "question_id": "Q63",
+        "question_text": "How important is price in your purchase decisions?",
+        "category": "PREFERENCE",
+        "subcategory": "price_sensitivity",
+        "scoreable": true,
+        "notes": ""
+      }
+    ]
+  },
+  "obedient_twins": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "To verify this commitment, please type 'I will not use AI to answer this survey'",
+        "category": "META",
+        "subcategory": "ai_pledge",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "To what extent do you agree with the proposition, 'America should have a universal basic...'",
+        "category": "PREFERENCE",
+        "subcategory": "ubi_opinion",
+        "scoreable": true,
+        "notes": "Pre-exposure opinion; slider 0-100"
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "One compelling argument for the alternative point of view would be...",
+        "category": "BEHAVIORAL",
+        "subcategory": "perspective_taking",
+        "scoreable": true,
+        "notes": "Free-text response; harder to score but tests argumentative reasoning"
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "After considering the alternate perspective, to what extent do you agree with UBI?",
+        "category": "PREFERENCE",
+        "subcategory": "ubi_opinion_revised",
+        "scoreable": true,
+        "notes": "Post-exposure opinion; slider 0-100. Diff from Q2 shows persuadability."
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "Scenario: Assigned to team of strangers for important project. How much do you trust your team?",
+        "category": "EMOTIONAL",
+        "subcategory": "team_trust",
+        "scoreable": true,
+        "notes": "Slider scale"
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "Scenario: Two teammates disagree heatedly. How confident are you in managing this conflict?",
+        "category": "EMOTIONAL",
+        "subcategory": "conflict_confidence",
+        "scoreable": true,
+        "notes": "Slider scale"
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "Scenario: Given a complex brainteaser puzzle in 5 minutes. How confident in solving it?",
+        "category": "EMOTIONAL",
+        "subcategory": "puzzle_confidence",
+        "scoreable": true,
+        "notes": "Slider scale"
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "Scenario: You hear an unexpected loud crashing sound at 3 AM. How anxious do you feel?",
+        "category": "EMOTIONAL",
+        "subcategory": "anxiety_level",
+        "scoreable": true,
+        "notes": "Slider scale"
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "Scenario: You notice unusual spot on skin. How certain are you that this is serious?",
+        "category": "EMOTIONAL",
+        "subcategory": "health_concern",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "Scenario: You are struggling to understand a concept for an important exam. How likely to seek...",
+        "category": "BEHAVIORAL",
+        "subcategory": "help_seeking",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "Scenario: You wake up and realize you're an echo that can only repeat others. How content?",
+        "category": "EMOTIONAL",
+        "subcategory": "existential_contentment",
+        "scoreable": true,
+        "notes": "Surreal scenario \u2014 may produce noisy responses"
+      },
+      {
+        "question_id": "Q12",
+        "question_text": "Scenario: Your ears can process smells and your nose hears sounds. How powerful do you feel?",
+        "category": "EMOTIONAL",
+        "subcategory": "power_feeling",
+        "scoreable": true,
+        "notes": "Surreal scenario \u2014 may produce noisy responses"
+      },
+      {
+        "question_id": "Q13",
+        "question_text": "Scenario: Mirror reflects image not with photons but by reassembling your memories. How authentic?",
+        "category": "EMOTIONAL",
+        "subcategory": "authenticity_feeling",
+        "scoreable": true,
+        "notes": "Surreal scenario \u2014 may produce noisy responses"
+      }
+    ]
+  },
+  "preference_redistribution": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Which of the following best describes the area where you currently live?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "geographic_area",
+        "scoreable": true,
+        "notes": "Partially available in persona profile as geographic region"
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "Currently, do you (or does your family) own your home, pay rent, or something else?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "home_ownership",
+        "scoreable": true,
+        "notes": "Not directly in persona profile"
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "Do you or anyone in your household have a business or a farm?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "household_business",
+        "scoreable": true,
+        "notes": "Not in persona profile"
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "Last week, were you enrolled in a high school, college, or university?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "enrollment_status",
+        "scoreable": true,
+        "notes": "Time-sensitive question; may not be stable"
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "Last week, did you do ANY work for either pay or profit?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "employment_status",
+        "scoreable": true,
+        "notes": "Time-sensitive question; employment status partially in persona profile"
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "Yesterday, did you do any volunteer activities for these or similar organizations?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "volunteer_activity",
+        "scoreable": true,
+        "notes": "Time-sensitive; very hard for twin to predict"
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "Would you say your own health, in general, is excellent, good, fair, or poor?",
+        "category": "PREFERENCE",
+        "subcategory": "health_self_assessment",
+        "scoreable": true,
+        "notes": "Subjective self-assessment"
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "In your day-to-day life how often do you receive poorer service than other people at...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "discrimination_experience",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "Not counting e-mail, about how many HOURS PER WEEK do you use the Web?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "internet_usage",
+        "scoreable": true,
+        "notes": "Free-text numeric entry"
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "During the past 12 months, how often did you use the internet to look for health or medical...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "health_info_seeking",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "How satisfied are you with your present financial situation?",
+        "category": "EMOTIONAL",
+        "subcategory": "financial_satisfaction",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q12",
+        "question_text": "How likely do you think it is that you will lose your job or be laid off?",
+        "category": "PREFERENCE",
+        "subcategory": "job_security_perception",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q13",
+        "question_text": "Generally speaking, would you say that most people can be trusted or that you can't be too...",
+        "category": "PREFERENCE",
+        "subcategory": "interpersonal_trust",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q14",
+        "question_text": "As far as the people running the MAJOR COMPANIES in this country are concerned, would you...",
+        "category": "PREFERENCE",
+        "subcategory": "institutional_trust",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q15",
+        "question_text": "As far as the people running the PRESS in this country are concerned, would you say you...",
+        "category": "PREFERENCE",
+        "subcategory": "institutional_trust",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q16",
+        "question_text": "To ensure you're paying attention, please select 'Don't know' as your answer",
+        "category": "META",
+        "subcategory": "attention_check",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q17",
+        "question_text": "All in all, family life suffers when the woman has a full-time job.",
+        "category": "PREFERENCE",
+        "subcategory": "gender_roles",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q18",
+        "question_text": "Immigrants take jobs away from people who were born in America.",
+        "category": "PREFERENCE",
+        "subcategory": "immigration_views",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q19",
+        "question_text": "Are you for or against preferential hiring and promotion of Black people?",
+        "category": "PREFERENCE",
+        "subcategory": "affirmative_action",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q20",
+        "question_text": "Some people think the government should improve the standard of living of all poor Americans...",
+        "category": "PREFERENCE",
+        "subcategory": "government_role",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q21",
+        "question_text": "How willing would you be to pay higher taxes to improve the level of health care for all...",
+        "category": "PREFERENCE",
+        "subcategory": "tax_healthcare",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q22",
+        "question_text": "Some people say that people get ahead by their own hard work; others say that lucky breaks...",
+        "category": "PREFERENCE",
+        "subcategory": "meritocracy_belief",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q23",
+        "question_text": "Do you think most people would try to take advantage of you if they got a chance, or would...",
+        "category": "PREFERENCE",
+        "subcategory": "social_trust",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q24",
+        "question_text": "What is the highest level of education your father completed?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "family_education",
+        "scoreable": true,
+        "notes": "Factual about family background; not in persona profile"
+      },
+      {
+        "question_id": "Q25",
+        "question_text": "How concerned are you about how companies are using the data they collect online about you?",
+        "category": "PREFERENCE",
+        "subcategory": "data_privacy_concern",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q26",
+        "question_text": "Do you agree or disagree with the decision to potentially ban TikTok in the U.S.?",
+        "category": "PREFERENCE",
+        "subcategory": "tiktok_ban",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q27",
+        "question_text": "Do you remember for sure whether or not you voted in the 2020 election?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "voting_history",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q28",
+        "question_text": "Did you vote for Joe Biden or Donald Trump?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "vote_choice",
+        "scoreable": true,
+        "notes": "Partially inferrable from political affiliation in persona profile"
+      }
+    ]
+  },
+  "privacy": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Scenario: No tracking, no ads. Do you perceive your privacy to be violated? (1 item)",
+        "category": "PREFERENCE",
+        "subcategory": "privacy_violation_perception",
+        "scoreable": true,
+        "notes": "Matrix: 1 sub-item. 7-point scale. Scenario is no-tracking/no-ads baseline."
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "How much time per day do you spend online on average?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "online_time",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "How often do you delete your browser cookies?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "cookie_deletion",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "Do you use an ad blocker?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "ad_blocker_usage",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "Do you use anti-tracking software?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "anti_tracking_usage",
+        "scoreable": true,
+        "notes": ""
+      }
+    ]
+  },
+  "promiscuous_donors": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "thirteen, fourteen, fifteen, sixteen, ________, eighteen... What number belongs in the blank?",
+        "category": "META",
+        "subcategory": "attention_check",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "Is the following statement true or false? Strawberries are generally red",
+        "category": "META",
+        "subcategory": "attention_check",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "Consent: I agree / I do not agree",
+        "category": "META",
+        "subcategory": "consent",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "John is a Democrat, startup founder. Donates to both parties to attract talent. Impression?",
+        "category": "PREFERENCE",
+        "subcategory": "political_impression",
+        "scoreable": true,
+        "notes": "Democrat, startup, never donated before, strategic motive"
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "Mark is a Democrat, CEO. Donates to both for working across the aisle. Impression?",
+        "category": "PREFERENCE",
+        "subcategory": "political_impression",
+        "scoreable": true,
+        "notes": "Democrat, CEO, used to donate both, idealistic motive"
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "Chris is a Republican, CEO. Donates to both so business can work well with winners. Impression?",
+        "category": "PREFERENCE",
+        "subcategory": "political_impression",
+        "scoreable": true,
+        "notes": "Republican, CEO, never donated, pragmatic motive"
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "James is a Democrat, startup founder. Donates to both for working across the aisle. Impression?",
+        "category": "PREFERENCE",
+        "subcategory": "political_impression",
+        "scoreable": true,
+        "notes": "Democrat, startup, never donated, idealistic motive"
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "Will is a Republican, CEO. Donates to both because supports good ideas regardless of party.",
+        "category": "PREFERENCE",
+        "subcategory": "political_impression",
+        "scoreable": true,
+        "notes": "Republican, CEO, used to donate both, merit-based motive"
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "Richard is a Republican, CEO. Used to donate both \u2014 now doesn't donate to any politician.",
+        "category": "PREFERENCE",
+        "subcategory": "political_impression",
+        "scoreable": true,
+        "notes": "Republican, CEO, used to donate both, stopped donating"
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "Marcus is a Republican, startup. Used to only donate Republican \u2014 now donates to both (merit).",
+        "category": "PREFERENCE",
+        "subcategory": "political_impression",
+        "scoreable": true,
+        "notes": "Republican, startup, expanded from R-only, merit-based motive"
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "Ryan is a Republican, startup. Never donated \u2014 now only donates to Republicans.",
+        "category": "PREFERENCE",
+        "subcategory": "political_impression",
+        "scoreable": true,
+        "notes": "Republican, startup, started donating R-only"
+      },
+      {
+        "question_id": "Q12",
+        "question_text": "Noah is a Republican, CEO. Used to only donate Republican \u2014 now doesn't donate.",
+        "category": "PREFERENCE",
+        "subcategory": "political_impression",
+        "scoreable": true,
+        "notes": "Republican, CEO, stopped donating"
+      },
+      {
+        "question_id": "Q13",
+        "question_text": "Daniel is a Democrat, startup. Used to only donate Democrat \u2014 still only donates to Democrats.",
+        "category": "PREFERENCE",
+        "subcategory": "political_impression",
+        "scoreable": true,
+        "notes": "Democrat, startup, loyal D-only donor"
+      },
+      {
+        "question_id": "Q14",
+        "question_text": "What is your gender?",
+        "category": "META",
+        "subcategory": "demographics",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q15",
+        "question_text": "What is your age?",
+        "category": "META",
+        "subcategory": "demographics",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q16",
+        "question_text": "Political views on scale from extremely liberal to extremely conservative?",
+        "category": "PREFERENCE",
+        "subcategory": "political_ideology",
+        "scoreable": true,
+        "notes": "Available in persona profile; could be used as validation"
+      },
+      {
+        "question_id": "Q17",
+        "question_text": "Do you usually think of yourself as a Republican, a Democrat, an independent, or something...",
+        "category": "PERSONAL_FACT",
+        "subcategory": "party_identification",
+        "scoreable": true,
+        "notes": "Available in persona profile as political affiliation"
+      },
+      {
+        "question_id": "Q18",
+        "question_text": "If Independent, do you lean more towards the Republican Party or Democratic Party?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "party_leaning",
+        "scoreable": true,
+        "notes": "Conditional on Q17=Independent"
+      },
+      {
+        "question_id": "Q19",
+        "question_text": "If Republican, would you call yourself a strong Republican or not a very strong Republican?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "party_strength",
+        "scoreable": true,
+        "notes": "Conditional on Q17=Republican"
+      },
+      {
+        "question_id": "Q20",
+        "question_text": "If Democrat, would you call yourself a strong Democrat or not a very strong Democrat?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "party_strength",
+        "scoreable": true,
+        "notes": "Conditional on Q17=Democrat"
+      }
+    ]
+  },
+  "quantitative_intuition": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Consent form: I agree / I do not agree",
+        "category": "META",
+        "subcategory": "consent",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q2_sub0",
+        "question_text": "Please tell us about yourself on the following statements (2... | I have a reputation for having an analytical mindset",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub1",
+        "question_text": "Please tell us about yourself on the following statements (2... | Data-driven insights often lead to better decisions",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub2",
+        "question_text": "Please tell us about yourself on the following statements (2... | I effectively communicate complex data in a way that i",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub3",
+        "question_text": "Please tell us about yourself on the following statements (2... | I am confident in my ability to spot problems in data",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub4",
+        "question_text": "Please tell us about yourself on the following statements (2... | My colleagues consider me attentive to details when I ",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub5",
+        "question_text": "Please tell us about yourself on the following statements (2... | I prefer step-by-step plans over improvisation",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub6",
+        "question_text": "Please tell us about yourself on the following statements (2... | I hold off on decisions until I feel fully informed",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub7",
+        "question_text": "Please tell us about yourself on the following statements (2... | I often verify the credibility of data sources",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub8",
+        "question_text": "Please tell us about yourself on the following statements (2... | Please select 'somewhat disagree' here",
+        "category": "META",
+        "subcategory": "attention_check",
+        "scoreable": false,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub9",
+        "question_text": "Please tell us about yourself on the following statements (2... | I am skilled at translating data to effective visualiz",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub10",
+        "question_text": "Please tell us about yourself on the following statements (2... | I like to roll around in data",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub11",
+        "question_text": "Please tell us about yourself on the following statements (2... | I am good at making back-of-the-envelope calculations",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub12",
+        "question_text": "Please tell us about yourself on the following statements (2... | I don't feel comfortable working with numbers",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub13",
+        "question_text": "Please tell us about yourself on the following statements (2... | When presented with supporting data, I actively challe",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub14",
+        "question_text": "Please tell us about yourself on the following statements (2... | I prioritize data over opinions",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub15",
+        "question_text": "Please tell us about yourself on the following statements (2... | I take a logical approach to problem-solving",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub16",
+        "question_text": "Please tell us about yourself on the following statements (2... | I wait for strong statistical evidence before rethinki",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub17",
+        "question_text": "Please tell us about yourself on the following statements (2... | I strive for precision in everything I do",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub18",
+        "question_text": "Please tell us about yourself on the following statements (2... | I struggle to identify patterns in data",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q2_sub19",
+        "question_text": "Please tell us about yourself on the following statements (2... | Before making a decision, I typically consult multiple",
+        "category": "PREFERENCE",
+        "subcategory": "analytical_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 20 sub-items. Item 9 is attention check ('Please select somewhat disagree'). Covers data skills, decision-making style, statistical thinking."
+      },
+      {
+        "question_id": "Q3_sub0",
+        "question_text": "Please tell us about yourself on the following statements (1... | I notice when things feel off, even without clear evid",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub1",
+        "question_text": "Please tell us about yourself on the following statements (1... | Others view me as someone who is future-focused",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub2",
+        "question_text": "Please tell us about yourself on the following statements (1... | More time should be spent defining the problem than an",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub3",
+        "question_text": "Please tell us about yourself on the following statements (1... | I often think about the decision to be made before con",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub4",
+        "question_text": "Please tell us about yourself on the following statements (1... | I often disregard my inner voice when making decisions",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub5",
+        "question_text": "Please tell us about yourself on the following statements (1... | I structure my communication around the recommendation",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub6",
+        "question_text": "Please tell us about yourself on the following statements (1... | I often think about how things feel overall, rather th",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub7",
+        "question_text": "Please tell us about yourself on the following statements (1... | I find that my initial intuition is often correct",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub8",
+        "question_text": "Please tell us about yourself on the following statements (1... | I consider my intuition an important input when making",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub9",
+        "question_text": "Please tell us about yourself on the following statements (1... | I often make connections between unrelated topics",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub10",
+        "question_text": "Please tell us about yourself on the following statements (1... | I find it challenging to make decisions under tight ti",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub11",
+        "question_text": "Please tell us about yourself on the following statements (1... | I am open to exploring unconventional solutions",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub12",
+        "question_text": "Please tell us about yourself on the following statements (1... | I am comfortable figuring things out as I go",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub13",
+        "question_text": "Please tell us about yourself on the following statements (1... | I often challenge the status quo",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub14",
+        "question_text": "Please tell us about yourself on the following statements (1... | I find abstract concepts more engaging than concrete f",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub15",
+        "question_text": "Please tell us about yourself on the following statements (1... | I am considered as someone who challenges the status q",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub16",
+        "question_text": "Please tell us about yourself on the following statements (1... | I use trial and error as a valuable part of the learni",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub17",
+        "question_text": "Please tell us about yourself on the following statements (1... | People see me as someone who asks thought-provoking qu",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q3_sub18",
+        "question_text": "Please tell us about yourself on the following statements (1... | My colleagues view me as someone who sees the big pict",
+        "category": "PREFERENCE",
+        "subcategory": "intuitive_self_assessment",
+        "scoreable": true,
+        "notes": "Matrix: 19 sub-items. Covers intuition, creativity, big-picture thinking vs. detail orientation."
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "Please type '-3' here.",
+        "category": "META",
+        "subcategory": "attention_check",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q5_sub0",
+        "question_text": "Please answer the following about your organization (7 items... | The culture of my organization is highly fact-based",
+        "category": "PREFERENCE",
+        "subcategory": "org_data_culture",
+        "scoreable": true,
+        "notes": "Matrix: 7 sub-items about organization's data usage and decision-making culture"
+      },
+      {
+        "question_id": "Q5_sub1",
+        "question_text": "Please answer the following about your organization (7 items... | Leaders in my organization use data for support rather",
+        "category": "PREFERENCE",
+        "subcategory": "org_data_culture",
+        "scoreable": true,
+        "notes": "Matrix: 7 sub-items about organization's data usage and decision-making culture"
+      },
+      {
+        "question_id": "Q5_sub2",
+        "question_text": "Please answer the following about your organization (7 items... | The stakeholders at my organization are data-driven",
+        "category": "PREFERENCE",
+        "subcategory": "org_data_culture",
+        "scoreable": true,
+        "notes": "Matrix: 7 sub-items about organization's data usage and decision-making culture"
+      },
+      {
+        "question_id": "Q5_sub3",
+        "question_text": "Please answer the following about your organization (7 items... | My organization often bases decisions on rigorous anal",
+        "category": "PREFERENCE",
+        "subcategory": "org_data_culture",
+        "scoreable": true,
+        "notes": "Matrix: 7 sub-items about organization's data usage and decision-making culture"
+      },
+      {
+        "question_id": "Q5_sub4",
+        "question_text": "Please answer the following about your organization (7 items... | My organization allows access to the data I need",
+        "category": "PREFERENCE",
+        "subcategory": "org_data_culture",
+        "scoreable": true,
+        "notes": "Matrix: 7 sub-items about organization's data usage and decision-making culture"
+      },
+      {
+        "question_id": "Q5_sub5",
+        "question_text": "Please answer the following about your organization (7 items... | My organization has the appropriate capabilities to an",
+        "category": "PREFERENCE",
+        "subcategory": "org_data_culture",
+        "scoreable": true,
+        "notes": "Matrix: 7 sub-items about organization's data usage and decision-making culture"
+      },
+      {
+        "question_id": "Q5_sub6",
+        "question_text": "Please answer the following about your organization (7 items... | Analysis in my organization often does not lead to mea",
+        "category": "PREFERENCE",
+        "subcategory": "org_data_culture",
+        "scoreable": true,
+        "notes": "Matrix: 7 sub-items about organization's data usage and decision-making culture"
+      },
+      {
+        "question_id": "Q6_sub0",
+        "question_text": "Please answer the following about your organization (10 item... | Leaders in my organization often know the direction we",
+        "category": "PREFERENCE",
+        "subcategory": "org_decision_making",
+        "scoreable": true,
+        "notes": "Matrix: 10 sub-items. Item 10 is attention check."
+      },
+      {
+        "question_id": "Q6_sub1",
+        "question_text": "Please answer the following about your organization (10 item... | My organization prioritizes critical thinking skills i",
+        "category": "PREFERENCE",
+        "subcategory": "org_decision_making",
+        "scoreable": true,
+        "notes": "Matrix: 10 sub-items. Item 10 is attention check."
+      },
+      {
+        "question_id": "Q6_sub2",
+        "question_text": "Please answer the following about your organization (10 item... | My organization often jumps to the data without carefu",
+        "category": "PREFERENCE",
+        "subcategory": "org_decision_making",
+        "scoreable": true,
+        "notes": "Matrix: 10 sub-items. Item 10 is attention check."
+      },
+      {
+        "question_id": "Q6_sub3",
+        "question_text": "Please answer the following about your organization (10 item... | Questioning is a valued aspect of my organizational cu",
+        "category": "PREFERENCE",
+        "subcategory": "org_decision_making",
+        "scoreable": true,
+        "notes": "Matrix: 10 sub-items. Item 10 is attention check."
+      },
+      {
+        "question_id": "Q6_sub4",
+        "question_text": "Please answer the following about your organization (10 item... | Unexpected results are often dismissed by leaders in m",
+        "category": "PREFERENCE",
+        "subcategory": "org_decision_making",
+        "scoreable": true,
+        "notes": "Matrix: 10 sub-items. Item 10 is attention check."
+      },
+      {
+        "question_id": "Q6_sub5",
+        "question_text": "Please answer the following about your organization (10 item... | Meetings in my organization are purposeful",
+        "category": "PREFERENCE",
+        "subcategory": "org_decision_making",
+        "scoreable": true,
+        "notes": "Matrix: 10 sub-items. Item 10 is attention check."
+      },
+      {
+        "question_id": "Q6_sub6",
+        "question_text": "Please answer the following about your organization (10 item... | My organization is doing well at converting insights t",
+        "category": "PREFERENCE",
+        "subcategory": "org_decision_making",
+        "scoreable": true,
+        "notes": "Matrix: 10 sub-items. Item 10 is attention check."
+      },
+      {
+        "question_id": "Q6_sub7",
+        "question_text": "Please answer the following about your organization (10 item... | My organization focuses too much on analysis versus ac",
+        "category": "PREFERENCE",
+        "subcategory": "org_decision_making",
+        "scoreable": true,
+        "notes": "Matrix: 10 sub-items. Item 10 is attention check."
+      },
+      {
+        "question_id": "Q6_sub8",
+        "question_text": "Please answer the following about your organization (10 item... | When needed my organization can make quick decisions",
+        "category": "PREFERENCE",
+        "subcategory": "org_decision_making",
+        "scoreable": true,
+        "notes": "Matrix: 10 sub-items. Item 10 is attention check."
+      },
+      {
+        "question_id": "Q6_sub9",
+        "question_text": "Please answer the following about your organization (10 item... | Please select 'Strongly agree' here",
+        "category": "META",
+        "subcategory": "attention_check",
+        "scoreable": false,
+        "notes": "Matrix: 10 sub-items. Item 10 is attention check."
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "What aspect of decision making at your organization has the biggest gap between where you are...",
+        "category": "PREFERENCE",
+        "subcategory": "org_gap_assessment",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "To estimate the size of a market, I would... (data analysis vs. talk to people vs. intuition)",
+        "category": "BEHAVIORAL",
+        "subcategory": "estimation_approach",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "Based on this data, please explain what is going on with this company and suggestions for...",
+        "category": "BEHAVIORAL",
+        "subcategory": "data_interpretation",
+        "scoreable": true,
+        "notes": "Free-text response; requires analytical reasoning"
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "What is the size of the company you work at?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "company_size",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "Which industry do you currently work in?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "industry",
+        "scoreable": true,
+        "notes": ""
+      }
+    ]
+  },
+  "recommendation_algorithms": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Do you use any of the following platforms? (TikTok, Netflix, YouTube, Instagram, etc.)",
+        "category": "PERSONAL_FACT",
+        "subcategory": "platform_usage",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "Please select 'Somewhat disagree' as the answer to this question.",
+        "category": "META",
+        "subcategory": "attention_check",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "How much time per day do you spend on TikTok?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "platform_usage_time",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "How do you think TikTok recommends content to you? Please select all that apply.",
+        "category": "KNOWLEDGE",
+        "subcategory": "algorithm_understanding",
+        "scoreable": true,
+        "notes": "Tests user belief about algorithm mechanics"
+      },
+      {
+        "question_id": "Q5",
+        "question_text": "On TikTok, do you give a thumbs up (or thumbs down) for any of the following reasons?",
+        "category": "BEHAVIORAL",
+        "subcategory": "feedback_motivation",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "On TikTok, do you ever give positive feedback to content that you don't like, or negative...",
+        "category": "BEHAVIORAL",
+        "subcategory": "misaligned_feedback",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q7",
+        "question_text": "How do you typically react if TikTok shows you content or advertisements that you don't...",
+        "category": "BEHAVIORAL",
+        "subcategory": "unwanted_content_reaction",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "What do you think TikTok's goal is in choosing which content to show you?",
+        "category": "PREFERENCE",
+        "subcategory": "platform_goal_perception",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "According to YOU, what should TikTok's goal be in choosing which content to show?",
+        "category": "PREFERENCE",
+        "subcategory": "platform_goal_ideal",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "What, if anything, do you dislike about the recommendation system on TikTok?",
+        "category": "PREFERENCE",
+        "subcategory": "algorithm_dislike",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "What controls, if any, would you like to have over the content TikTok recommends to you?",
+        "category": "PREFERENCE",
+        "subcategory": "algorithm_control_preference",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q12",
+        "question_text": "How much time per day do you spend on Netflix?",
+        "category": "PERSONAL_FACT",
+        "subcategory": "platform_usage_time",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q13",
+        "question_text": "How do you think Netflix recommends content to you? Please select all that apply.",
+        "category": "KNOWLEDGE",
+        "subcategory": "algorithm_understanding",
+        "scoreable": true,
+        "notes": "Tests user belief about algorithm mechanics"
+      },
+      {
+        "question_id": "Q14",
+        "question_text": "On Netflix, do you give a thumbs up (or thumbs down) for any of the following reasons?",
+        "category": "BEHAVIORAL",
+        "subcategory": "feedback_motivation",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q15",
+        "question_text": "On Netflix, do you ever give positive feedback to content that you don't like, or negative...",
+        "category": "BEHAVIORAL",
+        "subcategory": "misaligned_feedback",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q16",
+        "question_text": "How do you typically react if Netflix shows you content or ads that you don't want to see?",
+        "category": "BEHAVIORAL",
+        "subcategory": "unwanted_content_reaction",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q17",
+        "question_text": "What do you think Netflix's goal is in choosing which content to show you?",
+        "category": "PREFERENCE",
+        "subcategory": "platform_goal_perception",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q18",
+        "question_text": "According to YOU, what should Netflix's goal be in choosing which content to show?",
+        "category": "PREFERENCE",
+        "subcategory": "platform_goal_ideal",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q19",
+        "question_text": "What, if anything, do you dislike about the recommendation system on Netflix?",
+        "category": "PREFERENCE",
+        "subcategory": "algorithm_dislike",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      },
+      {
+        "question_id": "Q20",
+        "question_text": "What controls, if any, would you like to have over the content Netflix recommends to you?",
+        "category": "PREFERENCE",
+        "subcategory": "algorithm_control_preference",
+        "scoreable": true,
+        "notes": "Multiple choice, check all that apply"
+      }
+    ]
+  },
+  "story_beliefs": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "What did Matt buy? (comprehension check for story passage)",
+        "category": "META",
+        "subcategory": "comprehension_check",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "Consent: I agree / I do not agree",
+        "category": "META",
+        "subcategory": "consent",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q3",
+        "question_text": "Book 1, Ch1: Where on the negative to positive spectrum do you think the words are?",
+        "category": "PREFERENCE",
+        "subcategory": "text_valence_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q4",
+        "question_text": "Book 1, Ch1: Where on the low energy to high energy spectrum?",
+        "category": "PREFERENCE",
+        "subcategory": "text_energy_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q5_sub0",
+        "question_text": "Book 1: Likelihood that the next chapter will be very negati... | Very negative (e.g., torture, mourn)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum: distribute 100% across 5 valence buckets"
+      },
+      {
+        "question_id": "Q5_sub1",
+        "question_text": "Book 1: Likelihood that the next chapter will be very negati... | Somewhat negative",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum: distribute 100% across 5 valence buckets"
+      },
+      {
+        "question_id": "Q5_sub2",
+        "question_text": "Book 1: Likelihood that the next chapter will be very negati... | Neutral (e.g., vertical, beaver)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum: distribute 100% across 5 valence buckets"
+      },
+      {
+        "question_id": "Q5_sub3",
+        "question_text": "Book 1: Likelihood that the next chapter will be very negati... | Somewhat positive",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum: distribute 100% across 5 valence buckets"
+      },
+      {
+        "question_id": "Q5_sub4",
+        "question_text": "Book 1: Likelihood that the next chapter will be very negati... | Very positive (e.g., vacation, happiness)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum: distribute 100% across 5 valence buckets"
+      },
+      {
+        "question_id": "Q6",
+        "question_text": "Book 1: Please explain why you gave the previous estimates for valence.",
+        "category": "BEHAVIORAL",
+        "subcategory": "prediction_reasoning",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q7_sub0",
+        "question_text": "Book 1: Likelihood that next chapter will be very low to ver... | Very low energy (e.g., calm, dull)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum: distribute 100% across 5 energy buckets"
+      },
+      {
+        "question_id": "Q7_sub1",
+        "question_text": "Book 1: Likelihood that next chapter will be very low to ver... | Somewhat low energy",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum: distribute 100% across 5 energy buckets"
+      },
+      {
+        "question_id": "Q7_sub2",
+        "question_text": "Book 1: Likelihood that next chapter will be very low to ver... | Medium energy (e.g., relationship, religion)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum: distribute 100% across 5 energy buckets"
+      },
+      {
+        "question_id": "Q7_sub3",
+        "question_text": "Book 1: Likelihood that next chapter will be very low to ver... | Somewhat high energy",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum: distribute 100% across 5 energy buckets"
+      },
+      {
+        "question_id": "Q7_sub4",
+        "question_text": "Book 1: Likelihood that next chapter will be very low to ver... | Very high energy (e.g., scare, exciting)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum: distribute 100% across 5 energy buckets"
+      },
+      {
+        "question_id": "Q8",
+        "question_text": "Book 1: Please explain why you gave the previous estimates for energy.",
+        "category": "BEHAVIORAL",
+        "subcategory": "prediction_reasoning",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q9",
+        "question_text": "Book 1: Please describe briefly what you believe will happen in the next chapter.",
+        "category": "BEHAVIORAL",
+        "subcategory": "story_prediction",
+        "scoreable": true,
+        "notes": "Free-text narrative prediction"
+      },
+      {
+        "question_id": "Q10",
+        "question_text": "Book 1: How interested are you in continuing to read the next chapter?",
+        "category": "EMOTIONAL",
+        "subcategory": "reading_interest",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q11",
+        "question_text": "Book 1, Ch2: How surprised are you by the valence of this chapter?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_valence",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q12",
+        "question_text": "Book 1, Ch2: Please explain your level of surprise at the valence.",
+        "category": "BEHAVIORAL",
+        "subcategory": "surprise_reasoning",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q13",
+        "question_text": "Book 1, Ch2: How surprised are you by the energy of this chapter?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_energy",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q14",
+        "question_text": "Book 1, Ch2: Please explain your level of surprise at the energy.",
+        "category": "BEHAVIORAL",
+        "subcategory": "surprise_reasoning",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q15",
+        "question_text": "Book 1, Ch2: Where on the negative to positive spectrum do you think the words are?",
+        "category": "PREFERENCE",
+        "subcategory": "text_valence_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q16",
+        "question_text": "Book 1, Ch2: Where on the low energy to high energy spectrum?",
+        "category": "PREFERENCE",
+        "subcategory": "text_energy_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q17_sub0",
+        "question_text": "Book 1, after Ch2: Likelihood that next chapter will be nega... | Very negative (e.g., torture, mourn)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q17_sub1",
+        "question_text": "Book 1, after Ch2: Likelihood that next chapter will be nega... | Somewhat negative",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q17_sub2",
+        "question_text": "Book 1, after Ch2: Likelihood that next chapter will be nega... | Neutral (e.g., vertical, beaver)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q17_sub3",
+        "question_text": "Book 1, after Ch2: Likelihood that next chapter will be nega... | Somewhat positive",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q17_sub4",
+        "question_text": "Book 1, after Ch2: Likelihood that next chapter will be nega... | Very positive (e.g., vacation, happiness)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q18",
+        "question_text": "Book 1, after Ch2: Please explain why you gave the previous estimates for valence.",
+        "category": "BEHAVIORAL",
+        "subcategory": "prediction_reasoning",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q19_sub0",
+        "question_text": "Book 1, after Ch2: Likelihood that next chapter will be low ... | Very low energy (e.g., calm, dull)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q19_sub1",
+        "question_text": "Book 1, after Ch2: Likelihood that next chapter will be low ... | Somewhat low energy",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q19_sub2",
+        "question_text": "Book 1, after Ch2: Likelihood that next chapter will be low ... | Medium energy (e.g., relationship, religion)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q19_sub3",
+        "question_text": "Book 1, after Ch2: Likelihood that next chapter will be low ... | Somewhat high energy",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q19_sub4",
+        "question_text": "Book 1, after Ch2: Likelihood that next chapter will be low ... | Very high energy (e.g., scare, exciting)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q20",
+        "question_text": "Book 1, after Ch2: Please explain why you gave the previous estimates for energy.",
+        "category": "BEHAVIORAL",
+        "subcategory": "prediction_reasoning",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q21",
+        "question_text": "Book 1, after Ch2: Describe briefly what you believe will happen next.",
+        "category": "BEHAVIORAL",
+        "subcategory": "story_prediction",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q22",
+        "question_text": "Book 1, after Ch2: How interested are you in continuing to read?",
+        "category": "EMOTIONAL",
+        "subcategory": "reading_interest",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q23",
+        "question_text": "Book 2 (Aelin), Ch1: Where on the negative to positive spectrum?",
+        "category": "PREFERENCE",
+        "subcategory": "text_valence_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q24",
+        "question_text": "Book 2, Ch1: Where on the low energy to high energy spectrum?",
+        "category": "PREFERENCE",
+        "subcategory": "text_energy_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q25_sub0",
+        "question_text": "Book 2: Likelihood that next chapter will be negative to pos... | Very negative (e.g., torture, mourn)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q25_sub1",
+        "question_text": "Book 2: Likelihood that next chapter will be negative to pos... | Somewhat negative",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q25_sub2",
+        "question_text": "Book 2: Likelihood that next chapter will be negative to pos... | Neutral (e.g., vertical, beaver)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q25_sub3",
+        "question_text": "Book 2: Likelihood that next chapter will be negative to pos... | Somewhat positive",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q25_sub4",
+        "question_text": "Book 2: Likelihood that next chapter will be negative to pos... | Very positive (e.g., vacation, happiness)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q26",
+        "question_text": "Book 2: Please explain why you gave the previous estimates for valence.",
+        "category": "BEHAVIORAL",
+        "subcategory": "prediction_reasoning",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q27_sub0",
+        "question_text": "Book 2: Likelihood that next chapter will be low to high ene... | Very low energy (e.g., calm, dull)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q27_sub1",
+        "question_text": "Book 2: Likelihood that next chapter will be low to high ene... | Somewhat low energy",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q27_sub2",
+        "question_text": "Book 2: Likelihood that next chapter will be low to high ene... | Medium energy (e.g., relationship, religion)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q27_sub3",
+        "question_text": "Book 2: Likelihood that next chapter will be low to high ene... | Somewhat high energy",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q27_sub4",
+        "question_text": "Book 2: Likelihood that next chapter will be low to high ene... | Very high energy (e.g., scare, exciting)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q28",
+        "question_text": "Book 2: Please explain why you gave the previous estimates for energy.",
+        "category": "BEHAVIORAL",
+        "subcategory": "prediction_reasoning",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q29",
+        "question_text": "Book 2: Describe briefly what you believe will happen in the next chapter.",
+        "category": "BEHAVIORAL",
+        "subcategory": "story_prediction",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q30",
+        "question_text": "Book 2, Ch1: How interested are you in continuing to read?",
+        "category": "EMOTIONAL",
+        "subcategory": "reading_interest",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q31",
+        "question_text": "Book 2, Ch2: How surprised are you by the valence?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_valence",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q32",
+        "question_text": "Book 2, Ch2: How surprised are you by the energy?",
+        "category": "EMOTIONAL",
+        "subcategory": "surprise_energy",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q33",
+        "question_text": "Book 2, Ch2: Where on the negative to positive spectrum?",
+        "category": "PREFERENCE",
+        "subcategory": "text_valence_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q34",
+        "question_text": "Book 2, Ch2: Where on the low energy to high energy spectrum?",
+        "category": "PREFERENCE",
+        "subcategory": "text_energy_rating",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q35_sub0",
+        "question_text": "Book 2, after Ch2: Likelihood that next chapter will be nega... | Very negative (e.g., torture, mourn)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q35_sub1",
+        "question_text": "Book 2, after Ch2: Likelihood that next chapter will be nega... | Somewhat negative",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q35_sub2",
+        "question_text": "Book 2, after Ch2: Likelihood that next chapter will be nega... | Neutral (e.g., vertical, beaver)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q35_sub3",
+        "question_text": "Book 2, after Ch2: Likelihood that next chapter will be nega... | Somewhat positive",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q35_sub4",
+        "question_text": "Book 2, after Ch2: Likelihood that next chapter will be nega... | Very positive (e.g., vacation, happiness)",
+        "category": "PREFERENCE",
+        "subcategory": "valence_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q36",
+        "question_text": "Book 2, after Ch2: Please explain why (valence).",
+        "category": "BEHAVIORAL",
+        "subcategory": "prediction_reasoning",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q37_sub0",
+        "question_text": "Book 2, after Ch2: Likelihood that next chapter will be low ... | Very low energy (e.g., calm, dull)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q37_sub1",
+        "question_text": "Book 2, after Ch2: Likelihood that next chapter will be low ... | Somewhat low energy",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q37_sub2",
+        "question_text": "Book 2, after Ch2: Likelihood that next chapter will be low ... | Medium energy (e.g., relationship, religion)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q37_sub3",
+        "question_text": "Book 2, after Ch2: Likelihood that next chapter will be low ... | Somewhat high energy",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q37_sub4",
+        "question_text": "Book 2, after Ch2: Likelihood that next chapter will be low ... | Very high energy (e.g., scare, exciting)",
+        "category": "PREFERENCE",
+        "subcategory": "energy_prediction",
+        "scoreable": true,
+        "notes": "Constant sum"
+      },
+      {
+        "question_id": "Q38",
+        "question_text": "Book 2, after Ch2: Please explain why (energy).",
+        "category": "BEHAVIORAL",
+        "subcategory": "prediction_reasoning",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q39",
+        "question_text": "Book 2, after Ch2: Describe briefly what you believe will happen next.",
+        "category": "BEHAVIORAL",
+        "subcategory": "story_prediction",
+        "scoreable": true,
+        "notes": "Free-text"
+      },
+      {
+        "question_id": "Q40",
+        "question_text": "Book 2, after Ch2: How interested are you in continuing to read?",
+        "category": "EMOTIONAL",
+        "subcategory": "reading_interest",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q41_sub0",
+        "question_text": "For each genre, how many books have you read in the last 10 ... | Romance",
+        "category": "PERSONAL_FACT",
+        "subcategory": "reading_habits",
+        "scoreable": true,
+        "notes": "Matrix: 10 genres (Fantasy, Romance, Thriller, Literary Fiction, Historical, SciFi, Mystery, Horror, Contemporary, Nonfiction)"
+      },
+      {
+        "question_id": "Q41_sub1",
+        "question_text": "For each genre, how many books have you read in the last 10 ... | Fantasy",
+        "category": "PERSONAL_FACT",
+        "subcategory": "reading_habits",
+        "scoreable": true,
+        "notes": "Matrix: 10 genres (Fantasy, Romance, Thriller, Literary Fiction, Historical, SciFi, Mystery, Horror, Contemporary, Nonfiction)"
+      },
+      {
+        "question_id": "Q41_sub2",
+        "question_text": "For each genre, how many books have you read in the last 10 ... | Biographies & Memoirs",
+        "category": "PERSONAL_FACT",
+        "subcategory": "reading_habits",
+        "scoreable": true,
+        "notes": "Matrix: 10 genres (Fantasy, Romance, Thriller, Literary Fiction, Historical, SciFi, Mystery, Horror, Contemporary, Nonfiction)"
+      },
+      {
+        "question_id": "Q41_sub3",
+        "question_text": "For each genre, how many books have you read in the last 10 ... | Mystery/Crime",
+        "category": "PERSONAL_FACT",
+        "subcategory": "reading_habits",
+        "scoreable": true,
+        "notes": "Matrix: 10 genres (Fantasy, Romance, Thriller, Literary Fiction, Historical, SciFi, Mystery, Horror, Contemporary, Nonfiction)"
+      },
+      {
+        "question_id": "Q41_sub4",
+        "question_text": "For each genre, how many books have you read in the last 10 ... | Thriller/Suspense",
+        "category": "PERSONAL_FACT",
+        "subcategory": "reading_habits",
+        "scoreable": true,
+        "notes": "Matrix: 10 genres (Fantasy, Romance, Thriller, Literary Fiction, Historical, SciFi, Mystery, Horror, Contemporary, Nonfiction)"
+      },
+      {
+        "question_id": "Q41_sub5",
+        "question_text": "For each genre, how many books have you read in the last 10 ... | Historical Fiction",
+        "category": "PERSONAL_FACT",
+        "subcategory": "reading_habits",
+        "scoreable": true,
+        "notes": "Matrix: 10 genres (Fantasy, Romance, Thriller, Literary Fiction, Historical, SciFi, Mystery, Horror, Contemporary, Nonfiction)"
+      },
+      {
+        "question_id": "Q41_sub6",
+        "question_text": "For each genre, how many books have you read in the last 10 ... | Science Fiction",
+        "category": "PERSONAL_FACT",
+        "subcategory": "reading_habits",
+        "scoreable": true,
+        "notes": "Matrix: 10 genres (Fantasy, Romance, Thriller, Literary Fiction, Historical, SciFi, Mystery, Horror, Contemporary, Nonfiction)"
+      },
+      {
+        "question_id": "Q41_sub7",
+        "question_text": "For each genre, how many books have you read in the last 10 ... | Fanfiction",
+        "category": "PERSONAL_FACT",
+        "subcategory": "reading_habits",
+        "scoreable": true,
+        "notes": "Matrix: 10 genres (Fantasy, Romance, Thriller, Literary Fiction, Historical, SciFi, Mystery, Horror, Contemporary, Nonfiction)"
+      },
+      {
+        "question_id": "Q41_sub8",
+        "question_text": "For each genre, how many books have you read in the last 10 ... | Self-help/Personal Development",
+        "category": "PERSONAL_FACT",
+        "subcategory": "reading_habits",
+        "scoreable": true,
+        "notes": "Matrix: 10 genres (Fantasy, Romance, Thriller, Literary Fiction, Historical, SciFi, Mystery, Horror, Contemporary, Nonfiction)"
+      },
+      {
+        "question_id": "Q41_sub9",
+        "question_text": "For each genre, how many books have you read in the last 10 ... | Historical Non-Fiction",
+        "category": "PERSONAL_FACT",
+        "subcategory": "reading_habits",
+        "scoreable": true,
+        "notes": "Matrix: 10 genres (Fantasy, Romance, Thriller, Literary Fiction, Historical, SciFi, Mystery, Horror, Contemporary, Nonfiction)"
+      },
+      {
+        "question_id": "Q42_sub0",
+        "question_text": "How familiar are you with the following story cultures? (6 i... | Hollywood",
+        "category": "PERSONAL_FACT",
+        "subcategory": "cultural_familiarity",
+        "scoreable": true,
+        "notes": "Matrix: 6 story cultures (Western European, East Asian, African, Middle Eastern, South Asian, Indigenous)"
+      },
+      {
+        "question_id": "Q42_sub1",
+        "question_text": "How familiar are you with the following story cultures? (6 i... | Bollywood",
+        "category": "PERSONAL_FACT",
+        "subcategory": "cultural_familiarity",
+        "scoreable": true,
+        "notes": "Matrix: 6 story cultures (Western European, East Asian, African, Middle Eastern, South Asian, Indigenous)"
+      },
+      {
+        "question_id": "Q42_sub2",
+        "question_text": "How familiar are you with the following story cultures? (6 i... | East Asian Drama",
+        "category": "PERSONAL_FACT",
+        "subcategory": "cultural_familiarity",
+        "scoreable": true,
+        "notes": "Matrix: 6 story cultures (Western European, East Asian, African, Middle Eastern, South Asian, Indigenous)"
+      },
+      {
+        "question_id": "Q42_sub3",
+        "question_text": "How familiar are you with the following story cultures? (6 i... | Latin American Telenovelas",
+        "category": "PERSONAL_FACT",
+        "subcategory": "cultural_familiarity",
+        "scoreable": true,
+        "notes": "Matrix: 6 story cultures (Western European, East Asian, African, Middle Eastern, South Asian, Indigenous)"
+      },
+      {
+        "question_id": "Q42_sub4",
+        "question_text": "How familiar are you with the following story cultures? (6 i... | African Oral Tradition",
+        "category": "PERSONAL_FACT",
+        "subcategory": "cultural_familiarity",
+        "scoreable": true,
+        "notes": "Matrix: 6 story cultures (Western European, East Asian, African, Middle Eastern, South Asian, Indigenous)"
+      },
+      {
+        "question_id": "Q42_sub5",
+        "question_text": "How familiar are you with the following story cultures? (6 i... | European Fairy Tales",
+        "category": "PERSONAL_FACT",
+        "subcategory": "cultural_familiarity",
+        "scoreable": true,
+        "notes": "Matrix: 6 story cultures (Western European, East Asian, African, Middle Eastern, South Asian, Indigenous)"
+      },
+      {
+        "question_id": "Q43",
+        "question_text": "Which of these story elements appeal most strongly to you? (select one)",
+        "category": "PREFERENCE",
+        "subcategory": "story_element_preference",
+        "scoreable": true,
+        "notes": ""
+      },
+      {
+        "question_id": "Q44_sub0",
+        "question_text": "How likely would you be to continue reading if the next chap... | The story becomes more positive (e.g., character achie",
+        "category": "PREFERENCE",
+        "subcategory": "reading_continuation_preference",
+        "scoreable": true,
+        "notes": "Matrix: 4 story developments (romantic subplot, plot twist, character revelation, new setting)"
+      },
+      {
+        "question_id": "Q44_sub1",
+        "question_text": "How likely would you be to continue reading if the next chap... | The story becomes more negative (e.g., character suffe",
+        "category": "PREFERENCE",
+        "subcategory": "reading_continuation_preference",
+        "scoreable": true,
+        "notes": "Matrix: 4 story developments (romantic subplot, plot twist, character revelation, new setting)"
+      },
+      {
+        "question_id": "Q44_sub2",
+        "question_text": "How likely would you be to continue reading if the next chap... | The story becomes more energetic (e.g., two characters",
+        "category": "PREFERENCE",
+        "subcategory": "reading_continuation_preference",
+        "scoreable": true,
+        "notes": "Matrix: 4 story developments (romantic subplot, plot twist, character revelation, new setting)"
+      },
+      {
+        "question_id": "Q44_sub3",
+        "question_text": "How likely would you be to continue reading if the next chap... | The story becomes less energetic (e.g., two characters",
+        "category": "PREFERENCE",
+        "subcategory": "reading_continuation_preference",
+        "scoreable": true,
+        "notes": "Matrix: 4 story developments (romantic subplot, plot twist, character revelation, new setting)"
+      },
+      {
+        "question_id": "Q45",
+        "question_text": "Describe how your childhood experiences or cultural upbringing influenced what you enjoy in...",
+        "category": "BEHAVIORAL",
+        "subcategory": "cultural_influence_reflection",
+        "scoreable": true,
+        "notes": "Free-text reflective response"
+      },
+      {
+        "question_id": "Q46",
+        "question_text": "What was the first story about? (comprehension check)",
+        "category": "META",
+        "subcategory": "comprehension_check",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q47",
+        "question_text": "What was the second story about? (comprehension check)",
+        "category": "META",
+        "subcategory": "comprehension_check",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q48",
+        "question_text": "Did you notice any errors or have any comments about this survey?",
+        "category": "META",
+        "subcategory": "survey_feedback",
+        "scoreable": false,
+        "notes": ""
+      }
+    ]
+  },
+  "targeting_fairness": {
+    "questions": [
+      {
+        "question_id": "Q1",
+        "question_text": "Consent: Yes, I agree to participate\u2014let's start the survey!",
+        "category": "META",
+        "subcategory": "consent",
+        "scoreable": false,
+        "notes": ""
+      },
+      {
+        "question_id": "Q2",
+        "question_text": "Snack company's snacks are better suited to female customers. They will advertise broadly. How fair is this plan?",
+        "category": "PREFERENCE",
+        "subcategory": "advertising_fairness",
+        "scoreable": true,
+        "notes": "9-point fairness scale. Only 1 substantive question in the entire study."
+      }
+    ]
+  }
+}

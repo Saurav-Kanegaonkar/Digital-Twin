@@ -1,0 +1,6158 @@
+{
+  "model": "Qwen/Qwen2.5-7B-Instruct",
+  "temperature": 0,
+  "study": "promiscuous_donors",
+  "persona_type": "summary",
+  "predictions": {
+    "pid_1": {
+      "per_person_accuracy": 0.7949,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 4,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 5,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_2": {
+      "per_person_accuracy": 0.641,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_3": {
+      "per_person_accuracy": 0.7564,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 3,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 2,
+          "predicted": 3,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_4": {
+      "per_person_accuracy": 0.6282,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_6": {
+      "per_person_accuracy": 0.4615,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 5,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 5,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 5,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 3,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_9": {
+      "per_person_accuracy": 0.5897,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_11": {
+      "per_person_accuracy": 0.6795,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_12": {
+      "per_person_accuracy": 0.8333,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_14": {
+      "per_person_accuracy": 0.5897,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 6,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 5,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_16": {
+      "per_person_accuracy": 0.4103,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 6,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 6,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 7,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_17": {
+      "per_person_accuracy": 0.4744,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 5,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 5,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_18": {
+      "per_person_accuracy": 0.5769,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 6,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 6,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_20": {
+      "per_person_accuracy": 0.6923,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_21": {
+      "per_person_accuracy": 0.8077,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 1,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 5,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_22": {
+      "per_person_accuracy": 0.7692,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_23": {
+      "per_person_accuracy": 0.5256,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 2,
+          "predicted": 3,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_24": {
+      "per_person_accuracy": 0.4615,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 6,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 7,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 7,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 6,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_25": {
+      "per_person_accuracy": 0.7564,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_28": {
+      "per_person_accuracy": 0.8718,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 1,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_29": {
+      "per_person_accuracy": 0.8333,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_30": {
+      "per_person_accuracy": 0.7692,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 3,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 3,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 3,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_32": {
+      "per_person_accuracy": 0.5256,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 7,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 5,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 5,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 7,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 1,
+          "predicted": 7,
+          "accuracy": 0.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_34": {
+      "per_person_accuracy": 0.7821,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 5,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 5,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_39": {
+      "per_person_accuracy": 0.7051,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 2,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 2,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_40": {
+      "per_person_accuracy": 0.7821,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_41": {
+      "per_person_accuracy": 0.8205,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_42": {
+      "per_person_accuracy": 0.7436,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 4,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_44": {
+      "per_person_accuracy": 0.5,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 5,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 5,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_45": {
+      "per_person_accuracy": 0.7179,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_46": {
+      "per_person_accuracy": 0.5897,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 7,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 7,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_47": {
+      "per_person_accuracy": 0.6795,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 4,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_48": {
+      "per_person_accuracy": 0.7821,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 4,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_52": {
+      "per_person_accuracy": 0.7564,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_53": {
+      "per_person_accuracy": 0.7308,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 1,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 1,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 4,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 1,
+          "predicted": 3,
+          "accuracy": 0.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_54": {
+      "per_person_accuracy": 0.8462,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 3,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_55": {
+      "per_person_accuracy": 0.7564,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 1,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_56": {
+      "per_person_accuracy": 0.6795,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 7,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_58": {
+      "per_person_accuracy": 0.7436,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_60": {
+      "per_person_accuracy": 0.6026,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 4,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 4,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 7,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_61": {
+      "per_person_accuracy": 0.5641,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 5,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_62": {
+      "per_person_accuracy": 0.7436,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 7,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_63": {
+      "per_person_accuracy": 0.6538,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 6,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 1,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 3,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_64": {
+      "per_person_accuracy": 0.7179,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 7,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID592",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_65": {
+      "per_person_accuracy": 0.5769,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 3,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 5,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 5,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 7,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 5,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 5,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 1,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_66": {
+      "per_person_accuracy": 0.6923,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 3,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 6,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_70": {
+      "per_person_accuracy": 0.5385,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 3,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 6,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 3,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 3,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 7,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 1,
+          "predicted": 2,
+          "accuracy": 0.5,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_71": {
+      "per_person_accuracy": 0.641,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 1,
+          "predicted": 1,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 7,
+          "predicted": 1,
+          "accuracy": 0.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 3,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_72": {
+      "per_person_accuracy": 0.7051,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 7,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 4,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 6,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID591",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.667,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_73": {
+      "per_person_accuracy": 0.7564,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 6,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 3,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 6,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 5,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 3,
+          "predicted": 6,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 3,
+          "predicted": 2,
+          "accuracy": 0.833,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    },
+    "pid_74": {
+      "per_person_accuracy": 0.7308,
+      "n_scored": 13,
+      "details": [
+        {
+          "qid": "QID478_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q4_sub0"
+        },
+        {
+          "qid": "QID690_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 5,
+          "accuracy": 1.0,
+          "category": "UNKNOWN",
+          "pred_key": "Q5_sub0"
+        },
+        {
+          "qid": "QID692_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q6_sub0"
+        },
+        {
+          "qid": "QID693_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 7,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q7_sub0"
+        },
+        {
+          "qid": "QID694_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 6,
+          "accuracy": 0.667,
+          "category": "UNKNOWN",
+          "pred_key": "Q8_sub0"
+        },
+        {
+          "qid": "QID697_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 3,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q9_sub0"
+        },
+        {
+          "qid": "QID699_sub0",
+          "type": "Matrix",
+          "true": 6,
+          "predicted": 1,
+          "accuracy": 0.167,
+          "category": "UNKNOWN",
+          "pred_key": "Q10_sub0"
+        },
+        {
+          "qid": "QID701_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 7,
+          "accuracy": 0.5,
+          "category": "UNKNOWN",
+          "pred_key": "Q11_sub0"
+        },
+        {
+          "qid": "QID702_sub0",
+          "type": "Matrix",
+          "true": 4,
+          "predicted": 5,
+          "accuracy": 0.833,
+          "category": "UNKNOWN",
+          "pred_key": "Q12_sub0"
+        },
+        {
+          "qid": "QID703_sub0",
+          "type": "Matrix",
+          "true": 5,
+          "predicted": 1,
+          "accuracy": 0.333,
+          "category": "UNKNOWN",
+          "pred_key": "Q13_sub0"
+        },
+        {
+          "qid": "QID594",
+          "type": "MC",
+          "true": 4,
+          "predicted": 4,
+          "accuracy": 1.0,
+          "category": "PREFERENCE",
+          "pred_key": "Q16"
+        },
+        {
+          "qid": "QID590",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q17"
+        },
+        {
+          "qid": "QID593",
+          "type": "MC",
+          "true": 2,
+          "predicted": 2,
+          "accuracy": 1.0,
+          "category": "PERSONAL_FACT",
+          "pred_key": "Q18"
+        }
+      ]
+    }
+  }
+}
